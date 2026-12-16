@@ -1,0 +1,2 @@
+quantity,civic_frozen_total,frozen_from,frozen_until,snapshots_at_frozen_total,report_total,report_stamp,civic_final,nyt_final,civic_final_over_nyt,civic_final_over_report,source
+gloucester,59784,2026-11-04 02:19:25.524+00:00,2026-11-04 14:07:12.863+00:00,33,114579,2026-11-04 03:28:00+00:00,113196,115712,0.9782563606194691,0.9879297253423402,nj_gloucester_check.csv; county_series.parquet

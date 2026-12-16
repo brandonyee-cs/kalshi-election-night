@@ -1,0 +1,14 @@
+{
+ "A": 0.003843952143134854,
+ "B": 0.0009812044762069732,
+ "fit": "Gaussian MLE of the 2024 final margin on pseudo snapshots, Senate and Governor races",
+ "n_snap_fit": 2058,
+ "A_range_loso": [
+  0.0016093904321078526,
+  0.004863685822494736
+ ],
+ "B_range_loso": [
+  0.0008421726151841938,
+  0.001056987341139733
+ ]
+}

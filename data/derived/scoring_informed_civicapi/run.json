@@ -1,0 +1,227 @@
+{
+ "timing": "civicapi",
+ "sigma0": 0.0908,
+ "shift": "file:../data/inputs/shift_2020_24.csv",
+ "clip": 0.001,
+ "A": 0.003843952143134854,
+ "B": 0.0009812044762069732,
+ "A_in_sample_2026": 5.930592129589686e-12,
+ "B_in_sample_2026": 0.01642883262930773,
+ "informed_ok_races": 232,
+ "informed_ok_races_after_redistricting_exclusion": 175,
+ "redrawn_house_races_in_panel": 141,
+ "join": {
+  "rows_in_ok_races": 4868,
+  "exact_misses": 0,
+  "asof60_misses": 0,
+  "max_lag_seconds": 0.0
+ },
+ "count_only_loso_params": {
+  "AK": {
+   "sigma0": 0.02,
+   "k": 0.8
+  },
+  "AL": {
+   "sigma0": 0.02,
+   "k": 0.8
+  },
+  "AR": {
+   "sigma0": 0.02,
+   "k": 0.7
+  },
+  "AZ": {
+   "sigma0": 0.02,
+   "k": 0.8
+  },
+  "CA": {
+   "sigma0": 0.02,
+   "k": 0.8
+  },
+  "CO": {
+   "sigma0": 0.02,
+   "k": 0.8
+  },
+  "CT": {
+   "sigma0": 0.02,
+   "k": 0.8
+  },
+  "FL": {
+   "sigma0": 0.02,
+   "k": 0.8
+  },
+  "GA": {
+   "sigma0": 0.02,
+   "k": 0.8
+  },
+  "HI": {
+   "sigma0": 0.02,
+   "k": 0.8
+  },
+  "IA": {
+   "sigma0": 0.02,
+   "k": 0.8
+  },
+  "ID": {
+   "sigma0": 0.02,
+   "k": 0.8
+  },
+  "IL": {
+   "sigma0": 0.02,
+   "k": 0.8
+  },
+  "IN": {
+   "sigma0": 0.02,
+   "k": 0.8
+  },
+  "KS": {
+   "sigma0": 0.02,
+   "k": 0.8
+  },
+  "KY": {
+   "sigma0": 0.02,
+   "k": 0.8
+  },
+  "LA": {
+   "sigma0": 0.02,
+   "k": 0.8
+  },
+  "MA": {
+   "sigma0": 0.02,
+   "k": 0.8
+  },
+  "MD": {
+   "sigma0": 0.02,
+   "k": 0.8
+  },
+  "ME": {
+   "sigma0": 0.02,
+   "k": 0.8
+  },
+  "MI": {
+   "sigma0": 0.02,
+   "k": 0.7
+  },
+  "MN": {
+   "sigma0": 0.02,
+   "k": 0.8
+  },
+  "MO": {
+   "sigma0": 0.02,
+   "k": 0.8
+  },
+  "MS": {
+   "sigma0": 0.02,
+   "k": 0.7
+  },
+  "MT": {
+   "sigma0": 0.02,
+   "k": 0.8
+  },
+  "NC": {
+   "sigma0": 0.02,
+   "k": 0.8
+  },
+  "NE": {
+   "sigma0": 0.02,
+   "k": 0.8
+  },
+  "NH": {
+   "sigma0": 0.02,
+   "k": 0.8
+  },
+  "NJ": {
+   "sigma0": 0.02,
+   "k": 0.8
+  },
+  "NM": {
+   "sigma0": 0.02,
+   "k": 0.8
+  },
+  "NV": {
+   "sigma0": 0.02,
+   "k": 0.8
+  },
+  "NY": {
+   "sigma0": 0.02,
+   "k": 0.8
+  },
+  "OH": {
+   "sigma0": 0.02,
+   "k": 0.8
+  },
+  "OK": {
+   "sigma0": 0.02,
+   "k": 0.8
+  },
+  "OR": {
+   "sigma0": 0.02,
+   "k": 0.8
+  },
+  "PA": {
+   "sigma0": 0.02,
+   "k": 0.8
+  },
+  "RI": {
+   "sigma0": 0.02,
+   "k": 0.8
+  },
+  "SC": {
+   "sigma0": 0.02,
+   "k": 0.8
+  },
+  "SD": {
+   "sigma0": 0.02,
+   "k": 0.8
+  },
+  "TN": {
+   "sigma0": 0.02,
+   "k": 0.8
+  },
+  "TX": {
+   "sigma0": 0.02,
+   "k": 0.8
+  },
+  "UT": {
+   "sigma0": 0.02,
+   "k": 0.8
+  },
+  "VA": {
+   "sigma0": 0.02,
+   "k": 0.8
+  },
+  "VT": {
+   "sigma0": 0.02,
+   "k": 0.8
+  },
+  "WA": {
+   "sigma0": 0.02,
+   "k": 0.8
+  },
+  "WI": {
+   "sigma0": 0.02,
+   "k": 0.8
+  },
+  "WV": {
+   "sigma0": 0.02,
+   "k": 0.8
+  },
+  "WY": {
+   "sigma0": 0.02,
+   "k": 0.8
+  }
+ },
+ "priced91": {
+  "n": 91,
+  "informed_ok": 54,
+  "any_informed_snapshot": 54,
+  "informed_ok_after_exclusion": 43,
+  "redrawn_house": 32
+ },
+ "all_races": {
+  "informed_ok": 232,
+  "any_informed_snapshot": 225
+ },
+ "n_races": 408,
+ "n_snapshots": 9684,
+ "inf_row_share": 0.4878149524989674
+}

@@ -1,0 +1,49 @@
+role,window,trim,trim_key,measure,races,quiet_snapshots,value,lo,hi
+"bounds lag and absorption, not speed",quiet_prev30,0,none,lead on quiet snapshots,39,422,0.035256828296832986,-0.004189249860987006,0.06799998752952635
+"bounds lag and absorption, not speed",quiet_prev30,0,none,lead on all snapshots of the same races,39,422,0.1027236019779416,0.03743946656456117,0.2026269965183646
+"bounds lag and absorption, not speed",quiet_prev30,0,none,all minus quiet (not a 95 percent upper bound on the speed share: its interval is wider than the total),39,422,0.06746677368110862,-0.0069501116554864534,0.1868313496972251
+"bounds lag and absorption, not speed",quiet_prev30,0,none,lead on non-quiet snapshots (races with both),39,422,0.12224878315006225,0.039488307463048364,0.2622168947865927
+"bounds lag and absorption, not speed",quiet_prev30,5,all,lead on quiet snapshots,34,414,0.04266524674738811,-0.0009795304393145966,0.07601937866902421
+"bounds lag and absorption, not speed",quiet_prev30,5,all,lead on all snapshots of the same races,34,414,0.02602639200249694,-0.029098975895488287,0.11096256527785124
+"bounds lag and absorption, not speed",quiet_prev30,5,all,all minus quiet (not a 95 percent upper bound on the speed share: its interval is wider than the total),34,414,-0.016638854744891168,-0.07475447877990578,0.07587124522955868
+"bounds lag and absorption, not speed",quiet_prev30,5,all,lead on non-quiet snapshots (races with both),34,414,0.028089183698949537,-0.03524103688789794,0.11933406443290692
+"bounds lag and absorption, not speed",quiet_prev30,5,quiet,lead on quiet snapshots,34,202,0.004353193684045212,-0.01343639125724865,0.040114868736134464
+"bounds lag and absorption, not speed",quiet_prev30,5,quiet,lead on all snapshots of the same races,34,202,0.10856468210347471,0.045699511348260495,0.21197084970026905
+"bounds lag and absorption, not speed",quiet_prev30,5,quiet,all minus quiet (not a 95 percent upper bound on the speed share: its interval is wider than the total),34,202,0.1042114884194295,0.031689916939107325,0.21696261757841898
+"bounds lag and absorption, not speed",quiet_prev30,5,quiet,lead on non-quiet snapshots (races with both),34,202,0.13286164861402505,0.048716210267963286,0.2812268052180749
+"bounds lag and absorption, not speed",quiet_prev60,0,none,lead on quiet snapshots,36,384,0.03832174728345399,0.001971573989343287,0.07376544172261706
+"bounds lag and absorption, not speed",quiet_prev60,0,none,lead on all snapshots of the same races,36,384,0.09906108523291951,0.027746499163387377,0.1958981372845618
+"bounds lag and absorption, not speed",quiet_prev60,0,none,all minus quiet (not a 95 percent upper bound on the speed share: its interval is wider than the total),36,384,0.06073933794946552,-0.017606767154071872,0.1733804401539239
+"bounds lag and absorption, not speed",quiet_prev60,0,none,lead on non-quiet snapshots (races with both),36,384,0.11209178918516237,0.02730281482553446,0.23755534792869107
+"bounds lag and absorption, not speed",quiet_prev60,5,all,lead on quiet snapshots,31,377,0.04695089456906668,0.003040103764346106,0.08622147389184237
+"bounds lag and absorption, not speed",quiet_prev60,5,all,lead on all snapshots of the same races,31,377,0.014350836107428235,-0.03979473886820623,0.10037510758761499
+"bounds lag and absorption, not speed",quiet_prev60,5,all,all minus quiet (not a 95 percent upper bound on the speed share: its interval is wider than the total),31,377,-0.03260005846163845,-0.08541660020408648,0.06803105790147666
+"bounds lag and absorption, not speed",quiet_prev60,5,all,lead on non-quiet snapshots (races with both),31,377,0.01482314834016086,-0.0461190180793935,0.10925866498933033
+"bounds lag and absorption, not speed",quiet_prev60,5,quiet,lead on quiet snapshots,31,182,0.0049950548604173845,-0.015124024623381136,0.04288360820249283
+"bounds lag and absorption, not speed",quiet_prev60,5,quiet,lead on all snapshots of the same races,31,182,0.10487670266979093,0.04016857138718915,0.22987114458575345
+"bounds lag and absorption, not speed",quiet_prev60,5,quiet,all minus quiet (not a 95 percent upper bound on the speed share: its interval is wider than the total),31,182,0.09988164780937354,0.028033379733221973,0.23646150140107156
+"bounds lag and absorption, not speed",quiet_prev60,5,quiet,lead on non-quiet snapshots (races with both),31,182,0.12199911562228441,0.044095990874579646,0.2788179225076162
+information lower bound,quiet_next30,0,none,lead on quiet snapshots,24,411,0.0972122227793949,0.035269824067103765,0.18217556023272186
+information lower bound,quiet_next30,0,none,lead on all snapshots of the same races,24,411,0.1440017311624304,0.04555738948027643,0.3246029624375659
+information lower bound,quiet_next30,0,none,all minus quiet (not a 95 percent upper bound on the speed share: its interval is wider than the total),24,411,0.0467895083830355,-0.07250735126366119,0.2689743817664044
+information lower bound,quiet_next30,0,none,lead on non-quiet snapshots (races with both),24,411,0.1611728118558924,0.04764062843604996,0.36725056171967846
+information lower bound,quiet_next30,5,all,lead on quiet snapshots,19,405,0.12222691953695282,0.050394696761736066,0.258184187668642
+information lower bound,quiet_next30,5,all,lead on all snapshots of the same races,19,405,0.023392852452151325,-0.054956081285634076,0.15562739416512322
+information lower bound,quiet_next30,5,all,all minus quiet (not a 95 percent upper bound on the speed share: its interval is wider than the total),19,405,-0.0988340670848015,-0.2276376149929943,0.0688796575657495
+information lower bound,quiet_next30,5,all,lead on non-quiet snapshots (races with both),19,405,0.029479897072160307,-0.06309602969321479,0.17054986084423482
+information lower bound,quiet_next30,5,quiet,lead on quiet snapshots,19,369,0.025438001799928656,-0.004965497936144456,0.0781290392935747
+information lower bound,quiet_next30,5,quiet,lead on all snapshots of the same races,19,369,0.1797787389111795,0.06522352215118357,0.4298297579863918
+information lower bound,quiet_next30,5,quiet,all minus quiet (not a 95 percent upper bound on the speed share: its interval is wider than the total),19,369,0.15434073711125082,0.010135412355666227,0.43212260395559837
+information lower bound,quiet_next30,5,quiet,lead on non-quiet snapshots (races with both),19,369,0.20533867747040602,0.06982890015367917,0.4796381061816849
+information lower bound,quiet_next60,0,none,lead on quiet snapshots,16,369,0.10696832168191814,0.0019312824301044853,0.2231694404307068
+information lower bound,quiet_next60,0,none,lead on all snapshots of the same races,16,369,0.2076140614285401,0.10563048433810782,0.3626774336849244
+information lower bound,quiet_next60,0,none,all minus quiet (not a 95 percent upper bound on the speed share: its interval is wider than the total),16,369,0.10064573974662197,-0.06070528554113301,0.3072919948093459
+information lower bound,quiet_next60,0,none,lead on non-quiet snapshots (races with both),16,369,0.23154757346891436,0.11395216415823632,0.41479092038601767
+information lower bound,quiet_next60,5,all,lead on quiet snapshots,11,331,0.13903929781616128,0.0025503844752662493,0.33919491330935286
+information lower bound,quiet_next60,5,all,lead on all snapshots of the same races,11,331,0.06809440865967352,-0.01882740911950655,0.15332371340759576
+information lower bound,quiet_next60,5,all,all minus quiet (not a 95 percent upper bound on the speed share: its interval is wider than the total),11,331,-0.07094488915648776,-0.2759470226475336,0.06426630930018207
+information lower bound,quiet_next60,5,all,lead on non-quiet snapshots (races with both),11,331,0.07834631560771466,-0.02924582086935337,0.16573457424871538
+information lower bound,quiet_next60,5,quiet,lead on quiet snapshots,11,162,0.010115190803150133,-0.004664790600097946,0.08463806116054114
+information lower bound,quiet_next60,5,quiet,lead on all snapshots of the same races,11,162,0.23664736167448785,0.09353038427651118,0.5134727153851054
+information lower bound,quiet_next60,5,quiet,all minus quiet (not a 95 percent upper bound on the speed share: its interval is wider than the total),11,162,0.22653217087133773,0.054073481557962065,0.5178677143793522
+information lower bound,quiet_next60,5,quiet,lead on non-quiet snapshots (races with both),11,162,0.2744924875949508,0.10942598800014242,0.6078094342698155

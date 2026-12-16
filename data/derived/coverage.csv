@@ -1,0 +1,507 @@
+race_id,office,state,snaps,has_market,winner,candle_rows
+86907,US Senate,AL,159,True,R,205
+86905,House of Representatives,AL,32,True,R,125
+86900,House of Representatives,AL,18,True,R,133
+86902,House of Representatives,AL,44,True,R,60
+86904,House of Representatives,AL,33,True,R,168
+86906,House of Representatives,AL,38,True,D,139
+86903,House of Representatives,AL,48,True,R,38
+86901,House of Representatives,AL,38,True,D,274
+86908,Governor,AL,147,True,R,478
+86915,House of Representatives,AK,8,False,,0
+86916,US Senate,AK,8,True,D,2810
+148898,Governor,AK,8,False,,0
+86920,House of Representatives,AZ,8,True,D,70
+86925,House of Representatives,AZ,20,True,R,158
+86924,House of Representatives,AZ,7,True,R,1945
+86918,House of Representatives,AZ,40,True,R,2628
+86919,House of Representatives,AZ,8,True,D,54
+86917,House of Representatives,AZ,8,True,D,313
+86922,House of Representatives,AZ,28,True,D,160
+86923,House of Representatives,AZ,26,True,D,45
+86921,House of Representatives,AZ,11,True,R,1543
+86928,Governor,AZ,64,True,D,288
+86945,House of Representatives,AR,34,True,R,33
+86949,US Senate,AR,64,True,R,243
+86947,House of Representatives,AR,11,True,R,70
+86946,House of Representatives,AR,16,True,R,907
+86948,House of Representatives,AR,38,True,R,81
+86938,Governor,AR,64,True,R,148
+86984,House of Representatives,CA,26,False,,0
+86980,House of Representatives,CA,26,True,D,12
+86976,House of Representatives,CA,26,True,D,11
+86971,House of Representatives,CA,23,True,D,145
+86999,House of Representatives,CA,16,True,D,133
+87004,House of Representatives,CA,8,True,D,18
+86970,House of Representatives,CA,12,True,D,87
+87007,House of Representatives,CA,11,False,,0
+86966,House of Representatives,CA,27,True,D,4
+86994,House of Representatives,CA,26,True,D,4
+86985,House of Representatives,CA,38,True,D,27
+86990,House of Representatives,CA,17,True,D,51
+86981,House of Representatives,CA,31,True,D,48
+86961,House of Representatives,CA,18,True,D,123
+86977,House of Representatives,CA,31,True,D,9
+86989,House of Representatives,CA,11,True,D,59
+87005,House of Representatives,CA,30,True,R,232
+87008,House of Representatives,CA,16,True,D,66
+86996,House of Representatives,CA,34,True,D,94
+86967,House of Representatives,CA,20,True,D,22
+86972,House of Representatives,CA,39,True,R,1842
+86995,House of Representatives,CA,26,True,D,9
+87000,House of Representatives,CA,19,True,D,67
+86991,House of Representatives,CA,20,False,,0
+86962,House of Representatives,CA,5,False,,0
+86978,House of Representatives,CA,26,False,,0
+86958,House of Representatives,CA,9,True,D,23
+87006,House of Representatives,CA,14,True,D,110
+86986,House of Representatives,CA,26,True,D,7
+87009,House of Representatives,CA,7,True,D,58
+86982,House of Representatives,CA,30,True,D,7
+86973,House of Representatives,CA,17,True,D,45
+87001,House of Representatives,CA,28,False,,0
+86964,House of Representatives,CA,14,True,D,13
+86992,House of Representatives,CA,34,True,D,10
+86997,House of Representatives,CA,12,True,D,17
+86963,House of Representatives,CA,14,True,D,7
+86968,House of Representatives,CA,27,True,D,180
+86959,House of Representatives,CA,6,False,,0
+86987,House of Representatives,CA,26,False,,0
+87003,House of Representatives,CA,8,True,D,8
+86983,House of Representatives,CA,15,True,D,30
+86974,House of Representatives,CA,20,True,D,10
+86979,House of Representatives,CA,28,True,D,28
+87002,House of Representatives,CA,8,True,D,29
+86975,House of Representatives,CA,30,True,D,72
+86998,House of Representatives,CA,12,True,D,78
+86969,House of Representatives,CA,21,True,R,93
+86960,House of Representatives,CA,6,False,,0
+86965,House of Representatives,CA,11,True,D,18
+86988,House of Representatives,CA,34,True,D,16
+86993,House of Representatives,CA,33,True,D,11
+86952,Governor,CA,90,True,D,119
+87010,House of Representatives,CO,7,True,D,14
+87016,House of Representatives,CO,18,True,D,61
+87014,House of Representatives,CO,5,True,D,884
+87013,House of Representatives,CO,24,True,D,2036
+87022,US Senate,CO,39,True,D,64
+87015,House of Representatives,CO,14,True,D,65
+87017,House of Representatives,CO,13,True,D,176
+87011,House of Representatives,CO,23,True,D,43
+87012,House of Representatives,CO,22,True,R,1596
+87018,Governor,CO,39,True,D,94
+87024,House of Representatives,CT,17,True,D,41
+87027,House of Representatives,CT,37,True,D,17
+87025,House of Representatives,CT,33,True,D,108
+87023,House of Representatives,CT,24,True,D,67
+87028,House of Representatives,CT,27,True,D,241
+87026,Governor,CT,67,True,D,165
+87035,House of Representatives,DE,29,True,D,42
+87036,US Senate,DE,29,True,D,27
+87042,House of Representatives,FL,48,True,R,113
+87066,House of Representatives,FL,122,True,R,1864
+87058,House of Representatives,FL,102,True,R,24
+87043,House of Representatives,FL,138,True,R,154
+87046,House of Representatives,FL,107,True,R,1262
+87063,House of Representatives,FL,131,True,D,30
+87055,House of Representatives,FL,83,True,R,129
+87047,House of Representatives,FL,67,True,R,112
+87067,House of Representatives,FL,127,True,R,90
+87059,House of Representatives,FL,9,True,D,60
+87051,House of Representatives,FL,69,True,R,64
+87068,US Senate,FL,210,True,R,222
+87064,House of Representatives,FL,138,True,D,154
+87056,House of Representatives,FL,26,True,R,40
+87048,House of Representatives,FL,64,True,D,726
+87040,House of Representatives,FL,69,True,R,30
+87057,House of Representatives,FL,35,True,R,138
+87060,House of Representatives,FL,132,True,R,87
+87052,House of Representatives,FL,89,True,R,926
+87044,House of Representatives,FL,94,True,R,54
+87061,House of Representatives,FL,54,True,D,192
+87049,House of Representatives,FL,1,True,D,17
+87041,House of Representatives,FL,158,True,R,132
+87065,House of Representatives,FL,129,True,R,1229
+87050,House of Representatives,FL,67,True,R,118
+87053,House of Representatives,FL,114,True,D,147
+87045,House of Representatives,FL,150,True,R,44
+87062,House of Representatives,FL,40,True,D,26
+87054,House of Representatives,FL,134,True,R,60
+87069,Governor,FL,218,True,R,254
+87076,House of Representatives,GA,12,True,D,15
+87085,House of Representatives,GA,24,True,D,21
+87086,House of Representatives,GA,22,True,R,104
+87077,House of Representatives,GA,15,True,D,12
+87087,US Senate,GA,42,True,D,168
+87078,House of Representatives,GA,21,True,D,8
+87079,House of Representatives,GA,21,True,R,90
+87081,House of Representatives,GA,27,True,R,73
+87080,House of Representatives,GA,32,True,R,57
+87082,House of Representatives,GA,30,True,R,104
+87083,House of Representatives,GA,22,True,R,155
+87074,House of Representatives,GA,33,True,D,38
+87073,House of Representatives,GA,30,True,R,315
+87075,House of Representatives,GA,33,True,R,78
+87084,House of Representatives,GA,28,True,R,193
+87088,Governor,GA,43,True,D,269
+87098,House of Representatives,HI,5,True,D,11
+87099,House of Representatives,HI,10,True,D,35
+87100,Governor,HI,8,True,D,32
+87103,US Senate,ID,153,True,R,123
+87104,House of Representatives,ID,107,True,R,81
+87105,House of Representatives,ID,96,True,R,224
+87106,Governor,ID,156,True,R,200
+87118,House of Representatives,IL,17,True,D,45
+87113,House of Representatives,IL,24,True,D,70
+87126,House of Representatives,IL,17,True,R,73
+87121,House of Representatives,IL,10,True,D,24
+87116,House of Representatives,IL,19,True,D,25
+87129,US Senate,IL,78,True,D,48
+87124,House of Representatives,IL,14,True,D,90
+87119,House of Representatives,IL,16,True,D,69
+87114,House of Representatives,IL,21,True,D,63
+87127,House of Representatives,IL,23,True,R,150
+87122,House of Representatives,IL,15,True,D,53
+87117,House of Representatives,IL,21,True,D,104
+87112,House of Representatives,IL,22,True,D,47
+87125,House of Representatives,IL,16,True,D,30
+87120,House of Representatives,IL,21,True,D,6
+87115,House of Representatives,IL,21,True,D,61
+87128,House of Representatives,IL,15,True,D,26
+87123,House of Representatives,IL,34,True,R,35
+87130,Governor,IL,81,True,D,89
+87139,House of Representatives,IN,32,True,D,427
+87137,House of Representatives,IN,41,True,R,195
+87138,House of Representatives,IN,48,True,R,151
+87143,House of Representatives,IN,50,True,R,56
+87141,House of Representatives,IN,11,True,D,48
+87142,House of Representatives,IN,70,True,R,194
+87136,House of Representatives,IN,27,True,R,133
+87135,House of Representatives,IN,14,True,D,66
+87140,House of Representatives,IN,35,True,R,135
+87151,US Senate,IA,100,True,D,280
+87148,House of Representatives,IA,37,True,D,198
+87150,House of Representatives,IA,51,True,R,160
+87149,House of Representatives,IA,43,True,D,189
+87147,House of Representatives,IA,43,True,D,198
+87152,Governor,IA,113,True,D,241
+87160,House of Representatives,KS,22,True,D,12
+87158,House of Representatives,KS,101,True,R,110
+87162,US Senate,KS,158,True,D,330
+87159,House of Representatives,KS,71,True,R,307
+87161,House of Representatives,KS,45,True,R,176
+87163,Governor,KS,157,False,,0
+87169,House of Representatives,KY,32,True,R,52
+87171,House of Representatives,KY,24,True,R,80
+87173,House of Representatives,KY,17,True,D,335
+87168,House of Representatives,KY,36,True,R,70
+87170,House of Representatives,KY,7,True,D,33
+87172,House of Representatives,KY,37,True,R,49
+87174,US Senate,KY,114,True,R,285
+87177,House of Representatives,LA,41,True,R,31
+87179,House of Representatives,LA,45,True,R,85
+87181,House of Representatives,LA,42,True,R,2086
+87183,US Senate,LA,63,False,,0
+87178,House of Representatives,LA,40,True,D,9
+87180,House of Representatives,LA,47,True,R,130
+87182,House of Representatives,LA,33,True,R,1544
+87188,US Senate,ME,169,True,D,426
+87186,House of Representatives,ME,89,True,D,19
+87187,House of Representatives,ME,149,True,R,1477
+87189,Governor,ME,171,True,D,153
+87195,House of Representatives,MD,18,True,D,112
+87190,House of Representatives,MD,21,True,R,242
+87192,House of Representatives,MD,16,True,D,105
+87196,House of Representatives,MD,22,True,D,72
+87194,House of Representatives,MD,20,True,D,79
+87193,House of Representatives,MD,14,True,D,73
+87191,House of Representatives,MD,21,True,D,92
+87197,House of Representatives,MD,15,True,D,14
+87198,Governor,MD,41,True,D,66
+87271,House of Representatives,MA,39,True,D,61
+87272,House of Representatives,MA,4,True,D,4
+87270,House of Representatives,MA,3,True,D,3
+87269,House of Representatives,MA,34,True,D,28
+87274,House of Representatives,MA,49,True,D,18
+87275,US Senate,MA,223,True,D,110
+87273,House of Representatives,MA,36,True,D,62
+87267,House of Representatives,MA,10,True,D,3
+87268,House of Representatives,MA,36,True,D,18
+87266,House of Representatives,MA,74,True,D,31
+87276,Governor,MA,126,True,D,109
+87201,House of Representatives,MI,58,True,R,305
+87211,House of Representatives,MI,16,True,D,53
+87202,House of Representatives,MI,56,True,R,178
+87203,House of Representatives,MI,24,True,D,136
+87212,House of Representatives,MI,25,True,D,22
+87204,House of Representatives,MI,63,True,D,831
+87213,House of Representatives,MI,12,True,D,56
+87214,US Senate,MI,130,True,D,516
+87205,House of Representatives,MI,64,True,R,160
+87206,House of Representatives,MI,31,True,D,94
+87208,House of Representatives,MI,44,True,D,159
+87207,House of Representatives,MI,45,True,D,484
+87209,House of Representatives,MI,57,True,R,218
+87210,House of Representatives,MI,27,True,D,442
+87215,Governor,MI,130,True,D,288
+87223,House of Representatives,MN,6,True,D,74
+87221,House of Representatives,MN,39,True,D,1778
+87229,US Senate,MN,64,True,D,314
+87227,House of Representatives,MN,34,True,R,174
+87222,House of Representatives,MN,15,True,D,76
+87224,House of Representatives,MN,10,True,D,10
+87226,House of Representatives,MN,20,True,R,186
+87228,House of Representatives,MN,27,True,R,327
+87225,House of Representatives,MN,6,True,D,178
+87230,Governor,MN,66,True,D,258
+81000,House of Representatives,MS,34,True,R,169
+81003,House of Representatives,MS,22,True,R,66
+81004,US Senate,MS,89,True,D,2837
+81001,House of Representatives,MS,40,True,D,51
+81002,House of Representatives,MS,30,True,R,162
+87238,House of Representatives,MO,16,True,D,74
+87240,House of Representatives,MO,26,True,R,119
+87237,House of Representatives,MO,38,True,R,111
+87235,House of Representatives,MO,19,True,D,331
+87241,House of Representatives,MO,41,True,R,38
+87239,House of Representatives,MO,57,True,R,64
+87234,House of Representatives,MO,10,True,D,12
+87236,House of Representatives,MO,30,True,R,244
+87247,US Senate,MT,76,True,R,200
+87245,House of Representatives,MT,61,True,D,858
+87246,House of Representatives,MT,66,True,R,77
+87253,House of Representatives,NE,73,True,R,44
+87254,US Senate,NE,76,True,R,359
+87251,House of Representatives,NE,43,True,R,819
+87252,House of Representatives,NE,16,True,D,62
+87255,Governor,NE,78,False,,0
+87256,House of Representatives,NV,5,True,D,91
+87257,House of Representatives,NV,14,True,D,714
+87258,House of Representatives,NV,5,True,D,123
+87259,House of Representatives,NV,8,True,D,168
+87260,Governor,NV,29,True,D,440
+87282,House of Representatives,NH,67,True,D,83
+87283,US Senate,NH,48,True,D,146
+87281,House of Representatives,NH,46,True,D,124
+87284,Governor,NH,85,False,,0
+87297,House of Representatives,NJ,19,True,D,29
+87302,US Senate,NJ,50,True,D,79
+87296,House of Representatives,NJ,22,True,D,102
+87294,House of Representatives,NJ,14,True,D,23
+87290,House of Representatives,NJ,19,True,D,24
+87295,House of Representatives,NJ,11,True,D,47
+87300,House of Representatives,NJ,16,True,D,6
+87298,House of Representatives,NJ,16,True,D,89
+87299,House of Representatives,NJ,18,True,D,6
+87293,House of Representatives,NJ,15,True,R,63
+87291,House of Representatives,NJ,26,True,D,915
+87292,House of Representatives,NJ,17,True,D,47
+87301,House of Representatives,NJ,13,True,D,71
+87287,House of Representatives,NM,35,True,D,49
+87288,US Senate,NM,47,True,D,47
+87285,House of Representatives,NM,25,True,D,70
+87286,House of Representatives,NM,33,True,D,147
+87289,Governor,NM,48,True,D,176
+87328,House of Representatives,NY,11,True,D,56
+87320,House of Representatives,NY,27,True,D,19
+87326,House of Representatives,NY,42,True,R,136
+87325,House of Representatives,NY,37,True,R,125
+87317,House of Representatives,NY,27,True,D,28
+87316,House of Representatives,NY,21,True,D,12
+87322,House of Representatives,NY,28,True,D,116
+87321,House of Representatives,NY,38,True,D,82
+87313,House of Representatives,NY,26,True,R,125
+87312,House of Representatives,NY,24,True,D,35
+87319,House of Representatives,NY,27,True,D,1217
+87318,House of Representatives,NY,17,True,D,17
+87310,House of Representatives,NY,26,True,D,9
+87309,House of Representatives,NY,31,True,D,55
+87315,House of Representatives,NY,31,True,D,59
+87314,House of Representatives,NY,30,True,D,22
+87306,House of Representatives,NY,5,True,D,188
+87305,House of Representatives,NY,27,True,D,132
+87311,House of Representatives,NY,25,True,D,34
+87303,House of Representatives,NY,29,True,R,1255
+87327,House of Representatives,NY,10,True,D,66
+87308,House of Representatives,NY,26,True,D,9
+87307,House of Representatives,NY,26,True,D,27
+87324,House of Representatives,NY,46,True,D,74
+87323,House of Representatives,NY,54,True,R,934
+87304,House of Representatives,NY,29,True,R,1102
+87329,Governor,NY,94,True,D,130
+87336,House of Representatives,NC,32,True,D,1737
+87341,House of Representatives,NC,20,True,R,936
+87333,House of Representatives,NC,12,True,D,23
+87340,House of Representatives,NC,30,True,D,456
+87344,House of Representatives,NC,20,True,D,631
+87337,House of Representatives,NC,34,True,D,417
+87334,House of Representatives,NC,28,True,D,2846
+87343,House of Representatives,NC,11,True,D,21
+87335,House of Representatives,NC,18,True,D,50
+87339,House of Representatives,NC,30,True,R,524
+87342,House of Representatives,NC,27,False,,0
+87338,House of Representatives,NC,28,True,R,448
+87332,House of Representatives,NC,50,True,D,373
+87345,House of Representatives,NC,22,True,D,431
+87346,US Senate,NC,66,True,D,171
+87347,House of Representatives,ND,19,True,R,70
+87362,House of Representatives,OH,21,True,D,54
+87357,House of Representatives,OH,29,True,R,176
+87363,House of Representatives,OH,32,True,R,83
+87527,US Senate,OH,140,True,D,346
+87364,House of Representatives,OH,39,True,D,281
+87355,House of Representatives,OH,41,True,R,54
+87350,House of Representatives,OH,21,True,D,169
+87356,House of Representatives,OH,31,True,D,272
+87358,House of Representatives,OH,33,True,D,440
+87359,House of Representatives,OH,22,True,D,819
+87361,House of Representatives,OH,36,True,R,143
+87360,House of Representatives,OH,15,True,D,16
+87351,House of Representatives,OH,46,True,R,62
+87352,House of Representatives,OH,17,True,D,14
+87354,House of Representatives,OH,33,True,R,86
+87353,House of Representatives,OH,43,True,R,26
+87365,Governor,OH,148,True,D,326
+87510,House of Representatives,OK,23,True,R,48
+87512,House of Representatives,OK,51,True,R,86
+87509,House of Representatives,OK,50,True,R,225
+87526,US Senate,OK,71,True,R,158
+87513,House of Representatives,OK,33,True,R,452
+87511,House of Representatives,OK,35,True,R,55
+87582,Governor,OK,69,True,R,320
+87368,House of Representatives,OR,13,True,D,51
+87370,House of Representatives,OR,11,True,D,6
+87372,House of Representatives,OR,23,True,D,31
+87374,US Senate,OR,37,True,D,49
+87369,House of Representatives,OR,21,True,R,46
+87371,House of Representatives,OR,15,True,D,46
+87373,House of Representatives,OR,17,True,D,45
+87375,Governor,OR,38,True,D,281
+87382,House of Representatives,PA,14,True,D,153
+87377,House of Representatives,PA,9,True,D,11
+87383,House of Representatives,PA,22,True,D,128
+87385,House of Representatives,PA,13,True,D,169
+87380,House of Representatives,PA,19,True,D,15
+87386,House of Representatives,PA,14,True,R,196
+87388,House of Representatives,PA,20,True,R,63
+87376,House of Representatives,PA,26,True,D,330
+87378,House of Representatives,PA,9,True,D,75
+87391,House of Representatives,PA,17,True,R,200
+87379,House of Representatives,PA,15,True,D,32
+87381,House of Representatives,PA,11,True,D,27
+87389,House of Representatives,PA,20,True,R,135
+87384,House of Representatives,PA,28,True,R,152
+87390,House of Representatives,PA,25,True,R,100
+87392,House of Representatives,PA,11,True,D,73
+87387,House of Representatives,PA,16,True,D,18
+87393,Governor,PA,51,True,D,80
+87396,US Senate,RI,15,True,D,20
+87394,House of Representatives,RI,15,True,D,36
+87395,House of Representatives,RI,14,True,D,32
+87397,Governor,RI,15,True,D,56
+87409,US Senate,SC,124,True,D,343
+87404,House of Representatives,SC,38,True,R,25
+87402,House of Representatives,SC,27,True,D,907
+87408,House of Representatives,SC,40,True,R,99
+87406,House of Representatives,SC,42,True,R,161
+87403,House of Representatives,SC,21,True,R,779
+87405,House of Representatives,SC,9,True,R,128
+87407,House of Representatives,SC,44,True,D,53
+87410,Governor,SC,117,True,R,346
+87445,House of Representatives,SD,70,True,R,37
+87446,US Senate,SD,68,True,R,88
+87447,Governor,SD,67,True,R,144
+87450,House of Representatives,TN,25,True,R,144
+87455,House of Representatives,TN,30,True,R,135
+87449,House of Representatives,TN,26,True,R,173
+87454,House of Representatives,TN,25,True,R,791
+87448,House of Representatives,TN,25,True,R,138
+87453,House of Representatives,TN,41,True,R,170
+87451,House of Representatives,TN,21,True,D,1598
+87452,House of Representatives,TN,51,True,R,281
+87475,US Senate,TN,158,True,R,192
+87456,House of Representatives,TN,39,True,R,819
+87476,Governor,TN,147,True,R,397
+87436,House of Representatives,TX,7,True,D,74
+56011,House of Representatives,TX,19,True,D,162
+87417,House of Representatives,TX,10,True,D,442
+87427,House of Representatives,TX,10,True,D,26
+87437,House of Representatives,TX,8,True,R,849
+56012,House of Representatives,TX,12,True,R,255
+87418,House of Representatives,TX,21,True,R,158
+87428,House of Representatives,TX,43,True,D,415
+87438,US Senate,TX,248,True,D,307
+56013,House of Representatives,TX,19,True,D,115
+87419,House of Representatives,TX,10,True,R,261
+87429,House of Representatives,TX,14,True,R,213
+56004,House of Representatives,TX,28,True,R,191
+56014,House of Representatives,TX,23,True,R,340
+87420,House of Representatives,TX,46,True,R,64
+87430,House of Representatives,TX,21,True,R,281
+56005,House of Representatives,TX,16,True,R,123
+87411,House of Representatives,TX,24,True,R,36
+87421,House of Representatives,TX,18,True,R,72
+87431,House of Representatives,TX,8,True,D,11
+56006,House of Representatives,TX,26,True,R,299
+87412,House of Representatives,TX,12,True,R,957
+87422,House of Representatives,TX,14,True,D,316
+87432,House of Representatives,TX,14,True,D,24
+56007,House of Representatives,TX,26,True,R,274
+87413,House of Representatives,TX,17,True,R,316
+87423,House of Representatives,TX,8,True,D,88
+87433,House of Representatives,TX,29,True,R,851
+56008,House of Representatives,TX,17,True,R,777
+87414,House of Representatives,TX,16,True,R,738
+87424,House of Representatives,TX,17,True,R,325
+87434,House of Representatives,TX,10,True,D,17
+56009,House of Representatives,TX,12,True,R,112
+87415,House of Representatives,TX,21,True,R,303
+87425,House of Representatives,TX,14,True,D,41
+87435,House of Representatives,TX,19,True,D,201
+56010,House of Representatives,TX,34,True,R,839
+87416,House of Representatives,TX,14,True,D,34
+87426,House of Representatives,TX,12,True,R,89
+55857,Governor,TX,252,True,D,322
+87458,House of Representatives,UT,18,True,R,238
+87459,House of Representatives,UT,32,True,R,51
+87460,House of Representatives,UT,16,True,R,182
+87457,House of Representatives,UT,5,True,D,50
+87502,House of Representatives,VT,40,True,D,38
+87503,Governor,VT,44,True,R,349
+87466,House of Representatives,VA,48,True,R,145
+87468,House of Representatives,VA,22,True,D,54
+87471,House of Representatives,VA,6,True,D,59
+87469,House of Representatives,VA,55,True,R,62
+87470,House of Representatives,VA,27,True,D,16
+87461,House of Representatives,VA,45,True,D,904
+87464,House of Representatives,VA,50,True,D,40
+87462,House of Representatives,VA,45,True,D,187
+87463,House of Representatives,VA,45,True,D,54
+87472,US Senate,VA,108,True,D,77
+87467,House of Representatives,VA,45,True,D,61
+87465,House of Representatives,VA,49,True,R,1300
+87519,House of Representatives,WA,12,True,D,16
+87520,House of Representatives,WA,3,True,D,35
+87518,House of Representatives,WA,12,True,R,1942
+87517,House of Representatives,WA,15,True,R,1630
+87522,House of Representatives,WA,3,True,D,28
+87523,House of Representatives,WA,6,True,D,36
+87521,House of Representatives,WA,11,True,D,57
+87515,House of Representatives,WA,10,True,D,30
+87516,House of Representatives,WA,13,True,D,171
+87514,House of Representatives,WA,6,True,D,11
+87477,US Senate,WV,15,True,R,117
+87473,House of Representatives,WV,12,True,R,74
+87474,House of Representatives,WV,13,True,R,42
+87484,House of Representatives,WI,29,True,D,23
+87490,House of Representatives,WI,34,True,R,179
+87488,House of Representatives,WI,65,True,R,159
+87483,House of Representatives,WI,31,True,D,299
+87485,House of Representatives,WI,66,True,D,174
+87487,House of Representatives,WI,28,True,R,77
+87489,House of Representatives,WI,92,True,R,147
+87486,House of Representatives,WI,10,True,D,78
+87491,Governor,WI,145,True,D,261
+87495,House of Representatives,WY,41,True,R,94
+87496,US Senate,WY,39,True,R,68
+87497,Governor,WY,40,True,R,66

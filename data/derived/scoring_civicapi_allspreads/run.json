@@ -1,0 +1,11 @@
+{
+ "timing": "civicapi",
+ "sigma0": 0.0908,
+ "shift": "file:../data/inputs/shift_2020_24.csv",
+ "provisional": [
+  "sigma0 default",
+  "none"
+ ],
+ "n_races": 421,
+ "n_snapshots": 9996
+}

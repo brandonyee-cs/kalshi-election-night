@@ -1,0 +1,11 @@
+{
+ "timing": "civicapi",
+ "sigma0": 0.13497508483429632,
+ "shift": "loso2026",
+ "provisional": [
+  "sigma0 default",
+  "shift table fit on 2026 outcomes"
+ ],
+ "n_races": 408,
+ "n_snapshots": 9684
+}

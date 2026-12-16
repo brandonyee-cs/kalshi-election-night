@@ -1,0 +1,6398 @@
+{
+ "86907": {
+  "key": [
+   "S",
+   "AL",
+   null
+  ],
+  "civicapi_ids": [
+   "86907"
+  ],
+  "kalshi_events": [
+   "SENATEAL-26"
+  ]
+ },
+ "86905": {
+  "key": [
+   "H",
+   "AL",
+   "06"
+  ],
+  "civicapi_ids": [
+   "86905"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-AL06-26"
+  ]
+ },
+ "86900": {
+  "key": [
+   "H",
+   "AL",
+   "01"
+  ],
+  "civicapi_ids": [
+   "86900"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-AL01-26"
+  ]
+ },
+ "86902": {
+  "key": [
+   "H",
+   "AL",
+   "03"
+  ],
+  "civicapi_ids": [
+   "86902"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-AL03-26"
+  ]
+ },
+ "86904": {
+  "key": [
+   "H",
+   "AL",
+   "05"
+  ],
+  "civicapi_ids": [
+   "86904"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-AL05-26"
+  ]
+ },
+ "86906": {
+  "key": [
+   "H",
+   "AL",
+   "07"
+  ],
+  "civicapi_ids": [
+   "86906"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-AL07-26"
+  ]
+ },
+ "86903": {
+  "key": [
+   "H",
+   "AL",
+   "04"
+  ],
+  "civicapi_ids": [
+   "86903"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-AL04-26"
+  ]
+ },
+ "86901": {
+  "key": [
+   "H",
+   "AL",
+   "02"
+  ],
+  "civicapi_ids": [
+   "86901"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-AL02-26"
+  ]
+ },
+ "86908": {
+  "key": [
+   "G",
+   "AL",
+   null
+  ],
+  "civicapi_ids": [
+   "86908"
+  ],
+  "kalshi_events": [
+   "GOVPARTYAL-26"
+  ]
+ },
+ "86916": {
+  "key": [
+   "S",
+   "AK",
+   null
+  ],
+  "civicapi_ids": [
+   "86916"
+  ],
+  "kalshi_events": [
+   "SENATEAK-26"
+  ]
+ },
+ "148898": {
+  "key": [
+   "G",
+   "AK",
+   null
+  ],
+  "civicapi_ids": [
+   "148898"
+  ],
+  "kalshi_events": [
+   "KXGOVAK-26"
+  ]
+ },
+ "86920": {
+  "key": [
+   "H",
+   "AZ",
+   "04"
+  ],
+  "civicapi_ids": [
+   "86920"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-AZ04-26"
+  ]
+ },
+ "86925": {
+  "key": [
+   "H",
+   "AZ",
+   "09"
+  ],
+  "civicapi_ids": [
+   "86925"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-AZ09-26"
+  ]
+ },
+ "86924": {
+  "key": [
+   "H",
+   "AZ",
+   "08"
+  ],
+  "civicapi_ids": [
+   "86924"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-AZ08-26"
+  ]
+ },
+ "86918": {
+  "key": [
+   "H",
+   "AZ",
+   "02"
+  ],
+  "civicapi_ids": [
+   "86918"
+  ],
+  "kalshi_events": [
+   "HOUSEAZ2-26"
+  ]
+ },
+ "86919": {
+  "key": [
+   "H",
+   "AZ",
+   "03"
+  ],
+  "civicapi_ids": [
+   "86919"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-AZ03-26"
+  ]
+ },
+ "86917": {
+  "key": [
+   "H",
+   "AZ",
+   "01"
+  ],
+  "civicapi_ids": [
+   "86917"
+  ],
+  "kalshi_events": [
+   "HOUSEAZ1-26"
+  ]
+ },
+ "86922": {
+  "key": [
+   "H",
+   "AZ",
+   "06"
+  ],
+  "civicapi_ids": [
+   "86922"
+  ],
+  "kalshi_events": [
+   "HOUSEAZ6-26"
+  ]
+ },
+ "86923": {
+  "key": [
+   "H",
+   "AZ",
+   "07"
+  ],
+  "civicapi_ids": [
+   "86923"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-AZ07-26"
+  ]
+ },
+ "86921": {
+  "key": [
+   "H",
+   "AZ",
+   "05"
+  ],
+  "civicapi_ids": [
+   "86921"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-AZ05-26"
+  ]
+ },
+ "86928": {
+  "key": [
+   "G",
+   "AZ",
+   null
+  ],
+  "civicapi_ids": [
+   "86928"
+  ],
+  "kalshi_events": [
+   "GOVPARTYAZ-26"
+  ]
+ },
+ "86945": {
+  "key": [
+   "H",
+   "AR",
+   "01"
+  ],
+  "civicapi_ids": [
+   "86945"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-AR01-26"
+  ]
+ },
+ "86949": {
+  "key": [
+   "S",
+   "AR",
+   null
+  ],
+  "civicapi_ids": [
+   "86949"
+  ],
+  "kalshi_events": [
+   "SENATEAR-26"
+  ]
+ },
+ "86947": {
+  "key": [
+   "H",
+   "AR",
+   "03"
+  ],
+  "civicapi_ids": [
+   "86947"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-AR03-26"
+  ]
+ },
+ "86946": {
+  "key": [
+   "H",
+   "AR",
+   "02"
+  ],
+  "civicapi_ids": [
+   "86946"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-AR02-26"
+  ]
+ },
+ "86948": {
+  "key": [
+   "H",
+   "AR",
+   "04"
+  ],
+  "civicapi_ids": [
+   "86948"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-AR04-26"
+  ]
+ },
+ "86938": {
+  "key": [
+   "G",
+   "AR",
+   null
+  ],
+  "civicapi_ids": [
+   "86938"
+  ],
+  "kalshi_events": [
+   "GOVPARTYAR-26"
+  ]
+ },
+ "86980": {
+  "key": [
+   "H",
+   "CA",
+   "30"
+  ],
+  "civicapi_ids": [
+   "86980"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-CA30-26"
+  ]
+ },
+ "86976": {
+  "key": [
+   "H",
+   "CA",
+   "27"
+  ],
+  "civicapi_ids": [
+   "86976"
+  ],
+  "kalshi_events": [
+   "HOUSECA27-26"
+  ]
+ },
+ "86971": {
+  "key": [
+   "H",
+   "CA",
+   "22"
+  ],
+  "civicapi_ids": [
+   "86971"
+  ],
+  "kalshi_events": [
+   "HOUSECA22-26"
+  ]
+ },
+ "86999": {
+  "key": [
+   "H",
+   "CA",
+   "48"
+  ],
+  "civicapi_ids": [
+   "86999"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-CA48-26"
+  ]
+ },
+ "87004": {
+  "key": [
+   "H",
+   "CA",
+   "52"
+  ],
+  "civicapi_ids": [
+   "87004"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-CA52-26"
+  ]
+ },
+ "86970": {
+  "key": [
+   "H",
+   "CA",
+   "21"
+  ],
+  "civicapi_ids": [
+   "86970"
+  ],
+  "kalshi_events": [
+   "HOUSECA21-26"
+  ]
+ },
+ "86966": {
+  "key": [
+   "H",
+   "CA",
+   "18"
+  ],
+  "civicapi_ids": [
+   "86966"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-CA18-26"
+  ]
+ },
+ "86994": {
+  "key": [
+   "H",
+   "CA",
+   "43"
+  ],
+  "civicapi_ids": [
+   "86994"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-CA43-26"
+  ]
+ },
+ "86985": {
+  "key": [
+   "H",
+   "CA",
+   "35"
+  ],
+  "civicapi_ids": [
+   "86985"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-CA35-26"
+  ]
+ },
+ "86990": {
+  "key": [
+   "H",
+   "CA",
+   "03"
+  ],
+  "civicapi_ids": [
+   "86990"
+  ],
+  "kalshi_events": [
+   "HOUSECA3-26"
+  ]
+ },
+ "86981": {
+  "key": [
+   "H",
+   "CA",
+   "31"
+  ],
+  "civicapi_ids": [
+   "86981"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-CA31-26"
+  ]
+ },
+ "86961": {
+  "key": [
+   "H",
+   "CA",
+   "13"
+  ],
+  "civicapi_ids": [
+   "86961"
+  ],
+  "kalshi_events": [
+   "HOUSECA13-26"
+  ]
+ },
+ "86977": {
+  "key": [
+   "H",
+   "CA",
+   "28"
+  ],
+  "civicapi_ids": [
+   "86977"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-CA28-26"
+  ]
+ },
+ "86989": {
+  "key": [
+   "H",
+   "CA",
+   "39"
+  ],
+  "civicapi_ids": [
+   "86989"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-CA39-26"
+  ]
+ },
+ "87005": {
+  "key": [
+   "H",
+   "CA",
+   "05"
+  ],
+  "civicapi_ids": [
+   "87005"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-CA05-26"
+  ]
+ },
+ "87008": {
+  "key": [
+   "H",
+   "CA",
+   "08"
+  ],
+  "civicapi_ids": [
+   "87008"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-CA08-26"
+  ]
+ },
+ "86996": {
+  "key": [
+   "H",
+   "CA",
+   "45"
+  ],
+  "civicapi_ids": [
+   "86996"
+  ],
+  "kalshi_events": [
+   "HOUSECA45-26"
+  ]
+ },
+ "86967": {
+  "key": [
+   "H",
+   "CA",
+   "19"
+  ],
+  "civicapi_ids": [
+   "86967"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-CA19-26"
+  ]
+ },
+ "86972": {
+  "key": [
+   "H",
+   "CA",
+   "23"
+  ],
+  "civicapi_ids": [
+   "86972"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-CA23-26"
+  ]
+ },
+ "86995": {
+  "key": [
+   "H",
+   "CA",
+   "44"
+  ],
+  "civicapi_ids": [
+   "86995"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-CA44-26"
+  ]
+ },
+ "87000": {
+  "key": [
+   "H",
+   "CA",
+   "49"
+  ],
+  "civicapi_ids": [
+   "87000"
+  ],
+  "kalshi_events": [
+   "HOUSECA49-26"
+  ]
+ },
+ "86958": {
+  "key": [
+   "H",
+   "CA",
+   "10"
+  ],
+  "civicapi_ids": [
+   "86958"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-CA10-26"
+  ]
+ },
+ "87006": {
+  "key": [
+   "H",
+   "CA",
+   "06"
+  ],
+  "civicapi_ids": [
+   "87006"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-CA06-26"
+  ]
+ },
+ "86986": {
+  "key": [
+   "H",
+   "CA",
+   "36"
+  ],
+  "civicapi_ids": [
+   "86986"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-CA36-26"
+  ]
+ },
+ "87009": {
+  "key": [
+   "H",
+   "CA",
+   "09"
+  ],
+  "civicapi_ids": [
+   "87009"
+  ],
+  "kalshi_events": [
+   "HOUSECA9-26"
+  ]
+ },
+ "86982": {
+  "key": [
+   "H",
+   "CA",
+   "32"
+  ],
+  "civicapi_ids": [
+   "86982"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-CA32-26"
+  ]
+ },
+ "86973": {
+  "key": [
+   "H",
+   "CA",
+   "24"
+  ],
+  "civicapi_ids": [
+   "86973"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-CA24-26"
+  ]
+ },
+ "86964": {
+  "key": [
+   "H",
+   "CA",
+   "16"
+  ],
+  "civicapi_ids": [
+   "86964"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-CA16-26"
+  ]
+ },
+ "86992": {
+  "key": [
+   "H",
+   "CA",
+   "41"
+  ],
+  "civicapi_ids": [
+   "86992"
+  ],
+  "kalshi_events": [
+   "HOUSECA41-26"
+  ]
+ },
+ "86997": {
+  "key": [
+   "H",
+   "CA",
+   "46"
+  ],
+  "civicapi_ids": [
+   "86997"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-CA46-26"
+  ]
+ },
+ "86963": {
+  "key": [
+   "H",
+   "CA",
+   "15"
+  ],
+  "civicapi_ids": [
+   "86963"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-CA15-26"
+  ]
+ },
+ "86968": {
+  "key": [
+   "H",
+   "CA",
+   "01"
+  ],
+  "civicapi_ids": [
+   "86968"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-CA01-26"
+  ]
+ },
+ "87003": {
+  "key": [
+   "H",
+   "CA",
+   "51"
+  ],
+  "civicapi_ids": [
+   "87003"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-CA51-26"
+  ]
+ },
+ "86983": {
+  "key": [
+   "H",
+   "CA",
+   "33"
+  ],
+  "civicapi_ids": [
+   "86983"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-CA33-26"
+  ]
+ },
+ "86974": {
+  "key": [
+   "H",
+   "CA",
+   "25"
+  ],
+  "civicapi_ids": [
+   "86974"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-CA25-26"
+  ]
+ },
+ "86979": {
+  "key": [
+   "H",
+   "CA",
+   "02"
+  ],
+  "civicapi_ids": [
+   "86979"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-CA02-26"
+  ]
+ },
+ "87002": {
+  "key": [
+   "H",
+   "CA",
+   "50"
+  ],
+  "civicapi_ids": [
+   "87002"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-CA50-26"
+  ]
+ },
+ "86975": {
+  "key": [
+   "H",
+   "CA",
+   "26"
+  ],
+  "civicapi_ids": [
+   "86975"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-CA26-26"
+  ]
+ },
+ "86998": {
+  "key": [
+   "H",
+   "CA",
+   "47"
+  ],
+  "civicapi_ids": [
+   "86998"
+  ],
+  "kalshi_events": [
+   "HOUSECA47-26"
+  ]
+ },
+ "86969": {
+  "key": [
+   "H",
+   "CA",
+   "20"
+  ],
+  "civicapi_ids": [
+   "86969"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-CA20-26"
+  ]
+ },
+ "86965": {
+  "key": [
+   "H",
+   "CA",
+   "17"
+  ],
+  "civicapi_ids": [
+   "86965"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-CA17-26"
+  ]
+ },
+ "86988": {
+  "key": [
+   "H",
+   "CA",
+   "38"
+  ],
+  "civicapi_ids": [
+   "86988"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-CA38-26"
+  ]
+ },
+ "86993": {
+  "key": [
+   "H",
+   "CA",
+   "42"
+  ],
+  "civicapi_ids": [
+   "86993"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-CA42-26"
+  ]
+ },
+ "86952": {
+  "key": [
+   "G",
+   "CA",
+   null
+  ],
+  "civicapi_ids": [
+   "86952"
+  ],
+  "kalshi_events": [
+   "GOVPARTYCA-26"
+  ]
+ },
+ "87010": {
+  "key": [
+   "H",
+   "CO",
+   "01"
+  ],
+  "civicapi_ids": [
+   "87010"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-CO01-26"
+  ]
+ },
+ "87016": {
+  "key": [
+   "H",
+   "CO",
+   "07"
+  ],
+  "civicapi_ids": [
+   "87016"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-CO07-26"
+  ]
+ },
+ "87014": {
+  "key": [
+   "H",
+   "CO",
+   "05"
+  ],
+  "civicapi_ids": [
+   "87014"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-CO05-26"
+  ]
+ },
+ "87013": {
+  "key": [
+   "H",
+   "CO",
+   "04"
+  ],
+  "civicapi_ids": [
+   "87013"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-CO04-26"
+  ]
+ },
+ "87022": {
+  "key": [
+   "S",
+   "CO",
+   null
+  ],
+  "civicapi_ids": [
+   "87022"
+  ],
+  "kalshi_events": [
+   "SENATECO-26"
+  ]
+ },
+ "87015": {
+  "key": [
+   "H",
+   "CO",
+   "06"
+  ],
+  "civicapi_ids": [
+   "87015"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-CO06-26"
+  ]
+ },
+ "87017": {
+  "key": [
+   "H",
+   "CO",
+   "08"
+  ],
+  "civicapi_ids": [
+   "87017"
+  ],
+  "kalshi_events": [
+   "HOUSECO8-26"
+  ]
+ },
+ "87011": {
+  "key": [
+   "H",
+   "CO",
+   "02"
+  ],
+  "civicapi_ids": [
+   "87011"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-CO02-26"
+  ]
+ },
+ "87012": {
+  "key": [
+   "H",
+   "CO",
+   "03"
+  ],
+  "civicapi_ids": [
+   "87012"
+  ],
+  "kalshi_events": [
+   "HOUSECO3-26"
+  ]
+ },
+ "87018": {
+  "key": [
+   "G",
+   "CO",
+   null
+  ],
+  "civicapi_ids": [
+   "87018"
+  ],
+  "kalshi_events": [
+   "GOVPARTYCO-26"
+  ]
+ },
+ "87024": {
+  "key": [
+   "H",
+   "CT",
+   "04"
+  ],
+  "civicapi_ids": [
+   "87024"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-CT04-26"
+  ]
+ },
+ "87027": {
+  "key": [
+   "H",
+   "CT",
+   "02"
+  ],
+  "civicapi_ids": [
+   "87027"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-CT02-26"
+  ]
+ },
+ "87025": {
+  "key": [
+   "H",
+   "CT",
+   "05"
+  ],
+  "civicapi_ids": [
+   "87025"
+  ],
+  "kalshi_events": [
+   "HOUSECT5-26"
+  ]
+ },
+ "87023": {
+  "key": [
+   "H",
+   "CT",
+   "01"
+  ],
+  "civicapi_ids": [
+   "87023"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-CT01-26"
+  ]
+ },
+ "87028": {
+  "key": [
+   "H",
+   "CT",
+   "03"
+  ],
+  "civicapi_ids": [
+   "87028"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-CT03-26"
+  ]
+ },
+ "87026": {
+  "key": [
+   "G",
+   "CT",
+   null
+  ],
+  "civicapi_ids": [
+   "87026"
+  ],
+  "kalshi_events": [
+   "GOVPARTYCT-26"
+  ]
+ },
+ "87035": {
+  "key": [
+   "H",
+   "DE",
+   "AL"
+  ],
+  "civicapi_ids": [
+   "87035"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-DEAL-26"
+  ]
+ },
+ "87036": {
+  "key": [
+   "S",
+   "DE",
+   null
+  ],
+  "civicapi_ids": [
+   "87036"
+  ],
+  "kalshi_events": [
+   "SENATEDE-26"
+  ]
+ },
+ "87042": {
+  "key": [
+   "H",
+   "FL",
+   "03"
+  ],
+  "civicapi_ids": [
+   "87042"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-FL03-26"
+  ]
+ },
+ "87066": {
+  "key": [
+   "H",
+   "FL",
+   "27"
+  ],
+  "civicapi_ids": [
+   "87066"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-FL27-26"
+  ]
+ },
+ "87058": {
+  "key": [
+   "H",
+   "FL",
+   "19"
+  ],
+  "civicapi_ids": [
+   "87058"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-FL19-26"
+  ]
+ },
+ "87043": {
+  "key": [
+   "H",
+   "FL",
+   "04"
+  ],
+  "civicapi_ids": [
+   "87043"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-FL04-26"
+  ]
+ },
+ "87046": {
+  "key": [
+   "H",
+   "FL",
+   "07"
+  ],
+  "civicapi_ids": [
+   "87046"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-FL07-26"
+  ]
+ },
+ "87063": {
+  "key": [
+   "H",
+   "FL",
+   "24"
+  ],
+  "civicapi_ids": [
+   "87063"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-FL24-26"
+  ]
+ },
+ "87055": {
+  "key": [
+   "H",
+   "FL",
+   "16"
+  ],
+  "civicapi_ids": [
+   "87055"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-FL16-26"
+  ]
+ },
+ "87047": {
+  "key": [
+   "H",
+   "FL",
+   "08"
+  ],
+  "civicapi_ids": [
+   "87047"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-FL08-26"
+  ]
+ },
+ "87067": {
+  "key": [
+   "H",
+   "FL",
+   "28"
+  ],
+  "civicapi_ids": [
+   "87067"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-FL28-26"
+  ]
+ },
+ "87059": {
+  "key": [
+   "H",
+   "FL",
+   "20"
+  ],
+  "civicapi_ids": [
+   "87059"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-FL20-26"
+  ]
+ },
+ "87051": {
+  "key": [
+   "H",
+   "FL",
+   "12"
+  ],
+  "civicapi_ids": [
+   "87051"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-FL12-26"
+  ]
+ },
+ "87068": {
+  "key": [
+   "S",
+   "FL",
+   "special"
+  ],
+  "civicapi_ids": [
+   "87068"
+  ],
+  "kalshi_events": [
+   "SENATEFLS-26"
+  ]
+ },
+ "87064": {
+  "key": [
+   "H",
+   "FL",
+   "25"
+  ],
+  "civicapi_ids": [
+   "87064"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-FL25-26"
+  ]
+ },
+ "87056": {
+  "key": [
+   "H",
+   "FL",
+   "17"
+  ],
+  "civicapi_ids": [
+   "87056"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-FL17-26"
+  ]
+ },
+ "87048": {
+  "key": [
+   "H",
+   "FL",
+   "09"
+  ],
+  "civicapi_ids": [
+   "87048"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-FL09-26"
+  ]
+ },
+ "87040": {
+  "key": [
+   "H",
+   "FL",
+   "01"
+  ],
+  "civicapi_ids": [
+   "87040"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-FL01-26"
+  ]
+ },
+ "87057": {
+  "key": [
+   "H",
+   "FL",
+   "18"
+  ],
+  "civicapi_ids": [
+   "87057"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-FL18-26"
+  ]
+ },
+ "87060": {
+  "key": [
+   "H",
+   "FL",
+   "21"
+  ],
+  "civicapi_ids": [
+   "87060"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-FL21-26"
+  ]
+ },
+ "87052": {
+  "key": [
+   "H",
+   "FL",
+   "13"
+  ],
+  "civicapi_ids": [
+   "87052"
+  ],
+  "kalshi_events": [
+   "HOUSEFL13-26"
+  ]
+ },
+ "87044": {
+  "key": [
+   "H",
+   "FL",
+   "05"
+  ],
+  "civicapi_ids": [
+   "87044"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-FL05-26"
+  ]
+ },
+ "87061": {
+  "key": [
+   "H",
+   "FL",
+   "22"
+  ],
+  "civicapi_ids": [
+   "87061"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-FL22-26"
+  ]
+ },
+ "87049": {
+  "key": [
+   "H",
+   "FL",
+   "10"
+  ],
+  "civicapi_ids": [
+   "87049"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-FL10-26"
+  ]
+ },
+ "87041": {
+  "key": [
+   "H",
+   "FL",
+   "02"
+  ],
+  "civicapi_ids": [
+   "87041"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-FL02-26"
+  ]
+ },
+ "87065": {
+  "key": [
+   "H",
+   "FL",
+   "26"
+  ],
+  "civicapi_ids": [
+   "87065"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-FL26-26"
+  ]
+ },
+ "87050": {
+  "key": [
+   "H",
+   "FL",
+   "11"
+  ],
+  "civicapi_ids": [
+   "87050"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-FL11-26"
+  ]
+ },
+ "87053": {
+  "key": [
+   "H",
+   "FL",
+   "14"
+  ],
+  "civicapi_ids": [
+   "87053"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-FL14-26"
+  ]
+ },
+ "87045": {
+  "key": [
+   "H",
+   "FL",
+   "06"
+  ],
+  "civicapi_ids": [
+   "87045"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-FL06-26"
+  ]
+ },
+ "87062": {
+  "key": [
+   "H",
+   "FL",
+   "23"
+  ],
+  "civicapi_ids": [
+   "87062"
+  ],
+  "kalshi_events": [
+   "HOUSEFL23-26"
+  ]
+ },
+ "87054": {
+  "key": [
+   "H",
+   "FL",
+   "15"
+  ],
+  "civicapi_ids": [
+   "87054"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-FL15-26"
+  ]
+ },
+ "87069": {
+  "key": [
+   "G",
+   "FL",
+   null
+  ],
+  "civicapi_ids": [
+   "87069"
+  ],
+  "kalshi_events": [
+   "GOVPARTYFL-26"
+  ]
+ },
+ "87076": {
+  "key": [
+   "H",
+   "GA",
+   "04"
+  ],
+  "civicapi_ids": [
+   "87076"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-GA04-26"
+  ]
+ },
+ "87085": {
+  "key": [
+   "H",
+   "GA",
+   "13"
+  ],
+  "civicapi_ids": [
+   "87085"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-GA13-26"
+  ]
+ },
+ "87086": {
+  "key": [
+   "H",
+   "GA",
+   "14"
+  ],
+  "civicapi_ids": [
+   "87086"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-GA14-26"
+  ]
+ },
+ "87077": {
+  "key": [
+   "H",
+   "GA",
+   "05"
+  ],
+  "civicapi_ids": [
+   "87077"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-GA05-26"
+  ]
+ },
+ "87087": {
+  "key": [
+   "S",
+   "GA",
+   null
+  ],
+  "civicapi_ids": [
+   "87087"
+  ],
+  "kalshi_events": [
+   "SENATEGA-26"
+  ]
+ },
+ "87078": {
+  "key": [
+   "H",
+   "GA",
+   "06"
+  ],
+  "civicapi_ids": [
+   "87078"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-GA06-26"
+  ]
+ },
+ "87079": {
+  "key": [
+   "H",
+   "GA",
+   "07"
+  ],
+  "civicapi_ids": [
+   "87079"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-GA07-26"
+  ]
+ },
+ "87081": {
+  "key": [
+   "H",
+   "GA",
+   "09"
+  ],
+  "civicapi_ids": [
+   "87081"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-GA09-26"
+  ]
+ },
+ "87080": {
+  "key": [
+   "H",
+   "GA",
+   "08"
+  ],
+  "civicapi_ids": [
+   "87080"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-GA08-26"
+  ]
+ },
+ "87082": {
+  "key": [
+   "H",
+   "GA",
+   "10"
+  ],
+  "civicapi_ids": [
+   "87082"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-GA10-26"
+  ]
+ },
+ "87083": {
+  "key": [
+   "H",
+   "GA",
+   "11"
+  ],
+  "civicapi_ids": [
+   "87083"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-GA11-26"
+  ]
+ },
+ "87074": {
+  "key": [
+   "H",
+   "GA",
+   "02"
+  ],
+  "civicapi_ids": [
+   "87074"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-GA02-26"
+  ]
+ },
+ "87073": {
+  "key": [
+   "H",
+   "GA",
+   "01"
+  ],
+  "civicapi_ids": [
+   "87073"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-GA01-26"
+  ]
+ },
+ "87075": {
+  "key": [
+   "H",
+   "GA",
+   "03"
+  ],
+  "civicapi_ids": [
+   "87075"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-GA03-26"
+  ]
+ },
+ "87084": {
+  "key": [
+   "H",
+   "GA",
+   "12"
+  ],
+  "civicapi_ids": [
+   "87084"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-GA12-26"
+  ]
+ },
+ "87088": {
+  "key": [
+   "G",
+   "GA",
+   null
+  ],
+  "civicapi_ids": [
+   "87088"
+  ],
+  "kalshi_events": [
+   "GOVPARTYGA-26"
+  ]
+ },
+ "87098": {
+  "key": [
+   "H",
+   "HI",
+   "01"
+  ],
+  "civicapi_ids": [
+   "87098"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-HI01-26"
+  ]
+ },
+ "87099": {
+  "key": [
+   "H",
+   "HI",
+   "02"
+  ],
+  "civicapi_ids": [
+   "87099"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-HI02-26"
+  ]
+ },
+ "87100": {
+  "key": [
+   "G",
+   "HI",
+   null
+  ],
+  "civicapi_ids": [
+   "87100"
+  ],
+  "kalshi_events": [
+   "GOVPARTYHI-26"
+  ]
+ },
+ "87103": {
+  "key": [
+   "S",
+   "ID",
+   null
+  ],
+  "civicapi_ids": [
+   "87103"
+  ],
+  "kalshi_events": [
+   "SENATEID-26"
+  ]
+ },
+ "87104": {
+  "key": [
+   "H",
+   "ID",
+   "01"
+  ],
+  "civicapi_ids": [
+   "87104"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-ID01-26"
+  ]
+ },
+ "87105": {
+  "key": [
+   "H",
+   "ID",
+   "02"
+  ],
+  "civicapi_ids": [
+   "87105"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-ID02-26"
+  ]
+ },
+ "87106": {
+  "key": [
+   "G",
+   "ID",
+   null
+  ],
+  "civicapi_ids": [
+   "87106"
+  ],
+  "kalshi_events": [
+   "GOVPARTYID-26"
+  ]
+ },
+ "87118": {
+  "key": [
+   "H",
+   "IL",
+   "07"
+  ],
+  "civicapi_ids": [
+   "87118"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-IL07-26"
+  ]
+ },
+ "87113": {
+  "key": [
+   "H",
+   "IL",
+   "02"
+  ],
+  "civicapi_ids": [
+   "87113"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-IL02-26"
+  ]
+ },
+ "87126": {
+  "key": [
+   "H",
+   "IL",
+   "15"
+  ],
+  "civicapi_ids": [
+   "87126"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-IL15-26"
+  ]
+ },
+ "87121": {
+  "key": [
+   "H",
+   "IL",
+   "10"
+  ],
+  "civicapi_ids": [
+   "87121"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-IL10-26"
+  ]
+ },
+ "87116": {
+  "key": [
+   "H",
+   "IL",
+   "05"
+  ],
+  "civicapi_ids": [
+   "87116"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-IL05-26"
+  ]
+ },
+ "87129": {
+  "key": [
+   "S",
+   "IL",
+   null
+  ],
+  "civicapi_ids": [
+   "87129"
+  ],
+  "kalshi_events": [
+   "SENATEIL-26"
+  ]
+ },
+ "87124": {
+  "key": [
+   "H",
+   "IL",
+   "13"
+  ],
+  "civicapi_ids": [
+   "87124"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-IL13-26"
+  ]
+ },
+ "87119": {
+  "key": [
+   "H",
+   "IL",
+   "08"
+  ],
+  "civicapi_ids": [
+   "87119"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-IL08-26"
+  ]
+ },
+ "87114": {
+  "key": [
+   "H",
+   "IL",
+   "03"
+  ],
+  "civicapi_ids": [
+   "87114"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-IL03-26"
+  ]
+ },
+ "87127": {
+  "key": [
+   "H",
+   "IL",
+   "16"
+  ],
+  "civicapi_ids": [
+   "87127"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-IL16-26"
+  ]
+ },
+ "87122": {
+  "key": [
+   "H",
+   "IL",
+   "11"
+  ],
+  "civicapi_ids": [
+   "87122"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-IL11-26"
+  ]
+ },
+ "87117": {
+  "key": [
+   "H",
+   "IL",
+   "06"
+  ],
+  "civicapi_ids": [
+   "87117"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-IL06-26"
+  ]
+ },
+ "87112": {
+  "key": [
+   "H",
+   "IL",
+   "01"
+  ],
+  "civicapi_ids": [
+   "87112"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-IL01-26"
+  ]
+ },
+ "87125": {
+  "key": [
+   "H",
+   "IL",
+   "14"
+  ],
+  "civicapi_ids": [
+   "87125"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-IL14-26"
+  ]
+ },
+ "87120": {
+  "key": [
+   "H",
+   "IL",
+   "09"
+  ],
+  "civicapi_ids": [
+   "87120"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-IL09-26"
+  ]
+ },
+ "87115": {
+  "key": [
+   "H",
+   "IL",
+   "04"
+  ],
+  "civicapi_ids": [
+   "87115"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-IL04-26"
+  ]
+ },
+ "87128": {
+  "key": [
+   "H",
+   "IL",
+   "17"
+  ],
+  "civicapi_ids": [
+   "87128"
+  ],
+  "kalshi_events": [
+   "HOUSEIL17-26"
+  ]
+ },
+ "87123": {
+  "key": [
+   "H",
+   "IL",
+   "12"
+  ],
+  "civicapi_ids": [
+   "87123"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-IL12-26"
+  ]
+ },
+ "87130": {
+  "key": [
+   "G",
+   "IL",
+   null
+  ],
+  "civicapi_ids": [
+   "87130"
+  ],
+  "kalshi_events": [
+   "GOVPARTYIL-26"
+  ]
+ },
+ "87139": {
+  "key": [
+   "H",
+   "IN",
+   "05"
+  ],
+  "civicapi_ids": [
+   "87139"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-IN05-26"
+  ]
+ },
+ "87137": {
+  "key": [
+   "H",
+   "IN",
+   "03"
+  ],
+  "civicapi_ids": [
+   "87137"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-IN03-26"
+  ]
+ },
+ "87138": {
+  "key": [
+   "H",
+   "IN",
+   "04"
+  ],
+  "civicapi_ids": [
+   "87138"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-IN04-26"
+  ]
+ },
+ "87143": {
+  "key": [
+   "H",
+   "IN",
+   "09"
+  ],
+  "civicapi_ids": [
+   "87143"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-IN09-26"
+  ]
+ },
+ "87141": {
+  "key": [
+   "H",
+   "IN",
+   "07"
+  ],
+  "civicapi_ids": [
+   "87141"
+  ],
+  "kalshi_events": [
+   "KXHOUSEIN7-26"
+  ]
+ },
+ "87142": {
+  "key": [
+   "H",
+   "IN",
+   "08"
+  ],
+  "civicapi_ids": [
+   "87142"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-IN08-26"
+  ]
+ },
+ "87136": {
+  "key": [
+   "H",
+   "IN",
+   "02"
+  ],
+  "civicapi_ids": [
+   "87136"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-IN02-26"
+  ]
+ },
+ "87135": {
+  "key": [
+   "H",
+   "IN",
+   "01"
+  ],
+  "civicapi_ids": [
+   "87135"
+  ],
+  "kalshi_events": [
+   "HOUSEIN1-26"
+  ]
+ },
+ "87140": {
+  "key": [
+   "H",
+   "IN",
+   "06"
+  ],
+  "civicapi_ids": [
+   "87140"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-IN06-26"
+  ]
+ },
+ "87151": {
+  "key": [
+   "S",
+   "IA",
+   null
+  ],
+  "civicapi_ids": [
+   "87151"
+  ],
+  "kalshi_events": [
+   "SENATEIA-26"
+  ]
+ },
+ "87148": {
+  "key": [
+   "H",
+   "IA",
+   "02"
+  ],
+  "civicapi_ids": [
+   "87148"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-IA02-26"
+  ]
+ },
+ "87150": {
+  "key": [
+   "H",
+   "IA",
+   "04"
+  ],
+  "civicapi_ids": [
+   "87150"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-IA04-26"
+  ]
+ },
+ "87149": {
+  "key": [
+   "H",
+   "IA",
+   "03"
+  ],
+  "civicapi_ids": [
+   "87149"
+  ],
+  "kalshi_events": [
+   "HOUSEIA3-26"
+  ]
+ },
+ "87147": {
+  "key": [
+   "H",
+   "IA",
+   "01"
+  ],
+  "civicapi_ids": [
+   "87147"
+  ],
+  "kalshi_events": [
+   "HOUSEIA1-26"
+  ]
+ },
+ "87152": {
+  "key": [
+   "G",
+   "IA",
+   null
+  ],
+  "civicapi_ids": [
+   "87152"
+  ],
+  "kalshi_events": [
+   "GOVPARTYIA-26"
+  ]
+ },
+ "87160": {
+  "key": [
+   "H",
+   "KS",
+   "03"
+  ],
+  "civicapi_ids": [
+   "87160"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-KS03-26"
+  ]
+ },
+ "87158": {
+  "key": [
+   "H",
+   "KS",
+   "01"
+  ],
+  "civicapi_ids": [
+   "87158"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-KS01-26"
+  ]
+ },
+ "87162": {
+  "key": [
+   "S",
+   "KS",
+   null
+  ],
+  "civicapi_ids": [
+   "87162"
+  ],
+  "kalshi_events": [
+   "SENATEKS-26"
+  ]
+ },
+ "87159": {
+  "key": [
+   "H",
+   "KS",
+   "02"
+  ],
+  "civicapi_ids": [
+   "87159"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-KS02-26"
+  ]
+ },
+ "87161": {
+  "key": [
+   "H",
+   "KS",
+   "04"
+  ],
+  "civicapi_ids": [
+   "87161"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-KS04-26"
+  ]
+ },
+ "87169": {
+  "key": [
+   "H",
+   "KY",
+   "02"
+  ],
+  "civicapi_ids": [
+   "87169"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-KY02-26"
+  ]
+ },
+ "87171": {
+  "key": [
+   "H",
+   "KY",
+   "04"
+  ],
+  "civicapi_ids": [
+   "87171"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-KY04-26"
+  ]
+ },
+ "87173": {
+  "key": [
+   "H",
+   "KY",
+   "06"
+  ],
+  "civicapi_ids": [
+   "87173"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-KY06-26"
+  ]
+ },
+ "87168": {
+  "key": [
+   "H",
+   "KY",
+   "01"
+  ],
+  "civicapi_ids": [
+   "87168"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-KY01-26"
+  ]
+ },
+ "87170": {
+  "key": [
+   "H",
+   "KY",
+   "03"
+  ],
+  "civicapi_ids": [
+   "87170"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-KY03-26"
+  ]
+ },
+ "87172": {
+  "key": [
+   "H",
+   "KY",
+   "05"
+  ],
+  "civicapi_ids": [
+   "87172"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-KY05-26"
+  ]
+ },
+ "87174": {
+  "key": [
+   "S",
+   "KY",
+   null
+  ],
+  "civicapi_ids": [
+   "87174"
+  ],
+  "kalshi_events": [
+   "SENATELA-26"
+  ]
+ },
+ "87177": {
+  "key": [
+   "H",
+   "LA",
+   "01"
+  ],
+  "civicapi_ids": [
+   "87177"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-LA01-26"
+  ]
+ },
+ "87179": {
+  "key": [
+   "H",
+   "LA",
+   "03"
+  ],
+  "civicapi_ids": [
+   "87179"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-LA03-26"
+  ]
+ },
+ "87181": {
+  "key": [
+   "H",
+   "LA",
+   "05"
+  ],
+  "civicapi_ids": [
+   "87181"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-LA05-26"
+  ]
+ },
+ "87178": {
+  "key": [
+   "H",
+   "LA",
+   "02"
+  ],
+  "civicapi_ids": [
+   "87178"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-LA02-26"
+  ]
+ },
+ "87180": {
+  "key": [
+   "H",
+   "LA",
+   "04"
+  ],
+  "civicapi_ids": [
+   "87180"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-LA04-26"
+  ]
+ },
+ "87182": {
+  "key": [
+   "H",
+   "LA",
+   "06"
+  ],
+  "civicapi_ids": [
+   "87182"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-LA06-26"
+  ]
+ },
+ "87188": {
+  "key": [
+   "S",
+   "ME",
+   null
+  ],
+  "civicapi_ids": [
+   "87188"
+  ],
+  "kalshi_events": [
+   "SENATEME-26"
+  ]
+ },
+ "87186": {
+  "key": [
+   "H",
+   "ME",
+   "01"
+  ],
+  "civicapi_ids": [
+   "87186"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-ME01-26"
+  ]
+ },
+ "87187": {
+  "key": [
+   "H",
+   "ME",
+   "02"
+  ],
+  "civicapi_ids": [
+   "87187"
+  ],
+  "kalshi_events": [
+   "HOUSEME2-26"
+  ]
+ },
+ "87189": {
+  "key": [
+   "G",
+   "ME",
+   null
+  ],
+  "civicapi_ids": [
+   "87189"
+  ],
+  "kalshi_events": [
+   "GOVPARTYME-26"
+  ]
+ },
+ "87195": {
+  "key": [
+   "H",
+   "MD",
+   "06"
+  ],
+  "civicapi_ids": [
+   "87195"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-MD06-26"
+  ]
+ },
+ "87190": {
+  "key": [
+   "H",
+   "MD",
+   "01"
+  ],
+  "civicapi_ids": [
+   "87190"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-MD01-26"
+  ]
+ },
+ "87192": {
+  "key": [
+   "H",
+   "MD",
+   "03"
+  ],
+  "civicapi_ids": [
+   "87192"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-MD03-26"
+  ]
+ },
+ "87196": {
+  "key": [
+   "H",
+   "MD",
+   "07"
+  ],
+  "civicapi_ids": [
+   "87196"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-MD07-26"
+  ]
+ },
+ "87194": {
+  "key": [
+   "H",
+   "MD",
+   "05"
+  ],
+  "civicapi_ids": [
+   "87194"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-MD05-26"
+  ]
+ },
+ "87193": {
+  "key": [
+   "H",
+   "MD",
+   "04"
+  ],
+  "civicapi_ids": [
+   "87193"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-MD04-26"
+  ]
+ },
+ "87191": {
+  "key": [
+   "H",
+   "MD",
+   "02"
+  ],
+  "civicapi_ids": [
+   "87191"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-MD02-26"
+  ]
+ },
+ "87197": {
+  "key": [
+   "H",
+   "MD",
+   "08"
+  ],
+  "civicapi_ids": [
+   "87197"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-MD08-26"
+  ]
+ },
+ "87198": {
+  "key": [
+   "G",
+   "MD",
+   null
+  ],
+  "civicapi_ids": [
+   "87198"
+  ],
+  "kalshi_events": [
+   "GOVPARTYMD-26"
+  ]
+ },
+ "87271": {
+  "key": [
+   "H",
+   "MA",
+   "06"
+  ],
+  "civicapi_ids": [
+   "87271"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-MA06-26"
+  ]
+ },
+ "87272": {
+  "key": [
+   "H",
+   "MA",
+   "07"
+  ],
+  "civicapi_ids": [
+   "87272"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-MA07-26"
+  ]
+ },
+ "87270": {
+  "key": [
+   "H",
+   "MA",
+   "05"
+  ],
+  "civicapi_ids": [
+   "87270"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-MA05-26"
+  ]
+ },
+ "87269": {
+  "key": [
+   "H",
+   "MA",
+   "04"
+  ],
+  "civicapi_ids": [
+   "87269"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-MA04-26"
+  ]
+ },
+ "87274": {
+  "key": [
+   "H",
+   "MA",
+   "09"
+  ],
+  "civicapi_ids": [
+   "87274"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-MA09-26"
+  ]
+ },
+ "87275": {
+  "key": [
+   "S",
+   "MA",
+   null
+  ],
+  "civicapi_ids": [
+   "87275"
+  ],
+  "kalshi_events": [
+   "SENATEMA-26"
+  ]
+ },
+ "87273": {
+  "key": [
+   "H",
+   "MA",
+   "08"
+  ],
+  "civicapi_ids": [
+   "87273"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-MA08-26"
+  ]
+ },
+ "87267": {
+  "key": [
+   "H",
+   "MA",
+   "02"
+  ],
+  "civicapi_ids": [
+   "87267"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-MA02-26"
+  ]
+ },
+ "87268": {
+  "key": [
+   "H",
+   "MA",
+   "03"
+  ],
+  "civicapi_ids": [
+   "87268"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-MA03-26"
+  ]
+ },
+ "87266": {
+  "key": [
+   "H",
+   "MA",
+   "01"
+  ],
+  "civicapi_ids": [
+   "87266"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-MA01-26"
+  ]
+ },
+ "87276": {
+  "key": [
+   "G",
+   "MA",
+   null
+  ],
+  "civicapi_ids": [
+   "87276"
+  ],
+  "kalshi_events": [
+   "GOVPARTYMA-26"
+  ]
+ },
+ "87201": {
+  "key": [
+   "H",
+   "MI",
+   "01"
+  ],
+  "civicapi_ids": [
+   "87201"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-MI01-26"
+  ]
+ },
+ "87211": {
+  "key": [
+   "H",
+   "MI",
+   "11"
+  ],
+  "civicapi_ids": [
+   "87211"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-MI11-26"
+  ]
+ },
+ "87202": {
+  "key": [
+   "H",
+   "MI",
+   "02"
+  ],
+  "civicapi_ids": [
+   "87202"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-MI02-26"
+  ]
+ },
+ "87203": {
+  "key": [
+   "H",
+   "MI",
+   "03"
+  ],
+  "civicapi_ids": [
+   "87203"
+  ],
+  "kalshi_events": [
+   "HOUSEMI3-26"
+  ]
+ },
+ "87212": {
+  "key": [
+   "H",
+   "MI",
+   "12"
+  ],
+  "civicapi_ids": [
+   "87212"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-MI12-26"
+  ]
+ },
+ "87204": {
+  "key": [
+   "H",
+   "MI",
+   "04"
+  ],
+  "civicapi_ids": [
+   "87204"
+  ],
+  "kalshi_events": [
+   "HOUSEMI4-26"
+  ]
+ },
+ "87213": {
+  "key": [
+   "H",
+   "MI",
+   "13"
+  ],
+  "civicapi_ids": [
+   "87213"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-MI13-26"
+  ]
+ },
+ "87214": {
+  "key": [
+   "S",
+   "MI",
+   null
+  ],
+  "civicapi_ids": [
+   "87214"
+  ],
+  "kalshi_events": [
+   "SENATEMI-26"
+  ]
+ },
+ "87205": {
+  "key": [
+   "H",
+   "MI",
+   "05"
+  ],
+  "civicapi_ids": [
+   "87205"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-MI05-26"
+  ]
+ },
+ "87206": {
+  "key": [
+   "H",
+   "MI",
+   "06"
+  ],
+  "civicapi_ids": [
+   "87206"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-MI06-26"
+  ]
+ },
+ "87208": {
+  "key": [
+   "H",
+   "MI",
+   "08"
+  ],
+  "civicapi_ids": [
+   "87208"
+  ],
+  "kalshi_events": [
+   "HOUSEMI8-26"
+  ]
+ },
+ "87207": {
+  "key": [
+   "H",
+   "MI",
+   "07"
+  ],
+  "civicapi_ids": [
+   "87207"
+  ],
+  "kalshi_events": [
+   "HOUSEMI7-26"
+  ]
+ },
+ "87209": {
+  "key": [
+   "H",
+   "MI",
+   "09"
+  ],
+  "civicapi_ids": [
+   "87209"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-MI09-26"
+  ]
+ },
+ "87210": {
+  "key": [
+   "H",
+   "MI",
+   "10"
+  ],
+  "civicapi_ids": [
+   "87210"
+  ],
+  "kalshi_events": [
+   "HOUSEMI10-26"
+  ]
+ },
+ "87215": {
+  "key": [
+   "G",
+   "MI",
+   null
+  ],
+  "civicapi_ids": [
+   "87215"
+  ],
+  "kalshi_events": [
+   "GOVPARTYMI-26"
+  ]
+ },
+ "87223": {
+  "key": [
+   "H",
+   "MN",
+   "03"
+  ],
+  "civicapi_ids": [
+   "87223"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-MN03-26"
+  ]
+ },
+ "87221": {
+  "key": [
+   "H",
+   "MN",
+   "01"
+  ],
+  "civicapi_ids": [
+   "87221"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-MN01-26"
+  ]
+ },
+ "87229": {
+  "key": [
+   "S",
+   "MN",
+   null
+  ],
+  "civicapi_ids": [
+   "87229"
+  ],
+  "kalshi_events": [
+   "SENATEMN-26"
+  ]
+ },
+ "87227": {
+  "key": [
+   "H",
+   "MN",
+   "07"
+  ],
+  "civicapi_ids": [
+   "87227"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-MN07-26"
+  ]
+ },
+ "87222": {
+  "key": [
+   "H",
+   "MN",
+   "02"
+  ],
+  "civicapi_ids": [
+   "87222"
+  ],
+  "kalshi_events": [
+   "HOUSEMN2-26"
+  ]
+ },
+ "87224": {
+  "key": [
+   "H",
+   "MN",
+   "04"
+  ],
+  "civicapi_ids": [
+   "87224"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-MN04-26"
+  ]
+ },
+ "87226": {
+  "key": [
+   "H",
+   "MN",
+   "06"
+  ],
+  "civicapi_ids": [
+   "87226"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-MN06-26"
+  ]
+ },
+ "87228": {
+  "key": [
+   "H",
+   "MN",
+   "08"
+  ],
+  "civicapi_ids": [
+   "87228"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-MN08-26"
+  ]
+ },
+ "87225": {
+  "key": [
+   "H",
+   "MN",
+   "05"
+  ],
+  "civicapi_ids": [
+   "87225"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-MN05-26"
+  ]
+ },
+ "87230": {
+  "key": [
+   "G",
+   "MN",
+   null
+  ],
+  "civicapi_ids": [
+   "87230"
+  ],
+  "kalshi_events": [
+   "GOVPARTYMN-26"
+  ]
+ },
+ "81000": {
+  "key": [
+   "H",
+   "MS",
+   "01"
+  ],
+  "civicapi_ids": [
+   "81000"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-MS01-26"
+  ]
+ },
+ "81003": {
+  "key": [
+   "H",
+   "MS",
+   "04"
+  ],
+  "civicapi_ids": [
+   "81003"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-MS04-26"
+  ]
+ },
+ "81004": {
+  "key": [
+   "S",
+   "MS",
+   null
+  ],
+  "civicapi_ids": [
+   "81004"
+  ],
+  "kalshi_events": [
+   "SENATEMS-26"
+  ]
+ },
+ "81001": {
+  "key": [
+   "H",
+   "MS",
+   "02"
+  ],
+  "civicapi_ids": [
+   "81001"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-MS02-26"
+  ]
+ },
+ "81002": {
+  "key": [
+   "H",
+   "MS",
+   "03"
+  ],
+  "civicapi_ids": [
+   "81002"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-MS03-26"
+  ]
+ },
+ "87238": {
+  "key": [
+   "H",
+   "MO",
+   "05"
+  ],
+  "civicapi_ids": [
+   "87238"
+  ],
+  "kalshi_events": [
+   "KXHOUSEMO5-26"
+  ]
+ },
+ "87240": {
+  "key": [
+   "H",
+   "MO",
+   "07"
+  ],
+  "civicapi_ids": [
+   "87240"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-MO07-26"
+  ]
+ },
+ "87237": {
+  "key": [
+   "H",
+   "MO",
+   "04"
+  ],
+  "civicapi_ids": [
+   "87237"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-MO04-26"
+  ]
+ },
+ "87235": {
+  "key": [
+   "H",
+   "MO",
+   "02"
+  ],
+  "civicapi_ids": [
+   "87235"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-MO02-26"
+  ]
+ },
+ "87241": {
+  "key": [
+   "H",
+   "MO",
+   "08"
+  ],
+  "civicapi_ids": [
+   "87241"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-MO08-26"
+  ]
+ },
+ "87239": {
+  "key": [
+   "H",
+   "MO",
+   "06"
+  ],
+  "civicapi_ids": [
+   "87239"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-MO06-26"
+  ]
+ },
+ "87234": {
+  "key": [
+   "H",
+   "MO",
+   "01"
+  ],
+  "civicapi_ids": [
+   "87234"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-MO01-26"
+  ]
+ },
+ "87236": {
+  "key": [
+   "H",
+   "MO",
+   "03"
+  ],
+  "civicapi_ids": [
+   "87236"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-MO03-26"
+  ]
+ },
+ "87247": {
+  "key": [
+   "S",
+   "MT",
+   null
+  ],
+  "civicapi_ids": [
+   "87247"
+  ],
+  "kalshi_events": [
+   "SENATEMT-26"
+  ]
+ },
+ "87245": {
+  "key": [
+   "H",
+   "MT",
+   "01"
+  ],
+  "civicapi_ids": [
+   "87245"
+  ],
+  "kalshi_events": [
+   "HOUSEMT1-26"
+  ]
+ },
+ "87246": {
+  "key": [
+   "H",
+   "MT",
+   "02"
+  ],
+  "civicapi_ids": [
+   "87246"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-MT02-26"
+  ]
+ },
+ "87253": {
+  "key": [
+   "H",
+   "NE",
+   "03"
+  ],
+  "civicapi_ids": [
+   "87253"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-NE03-26"
+  ]
+ },
+ "87254": {
+  "key": [
+   "S",
+   "NE",
+   null
+  ],
+  "civicapi_ids": [
+   "87254"
+  ],
+  "kalshi_events": [
+   "SENATENE-26"
+  ]
+ },
+ "87251": {
+  "key": [
+   "H",
+   "NE",
+   "01"
+  ],
+  "civicapi_ids": [
+   "87251"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-NE01-26"
+  ]
+ },
+ "87252": {
+  "key": [
+   "H",
+   "NE",
+   "02"
+  ],
+  "civicapi_ids": [
+   "87252"
+  ],
+  "kalshi_events": [
+   "HOUSENE2-26"
+  ]
+ },
+ "87256": {
+  "key": [
+   "H",
+   "NV",
+   "01"
+  ],
+  "civicapi_ids": [
+   "87256"
+  ],
+  "kalshi_events": [
+   "HOUSENV1-26"
+  ]
+ },
+ "87257": {
+  "key": [
+   "H",
+   "NV",
+   "02"
+  ],
+  "civicapi_ids": [
+   "87257"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-NV02-26"
+  ]
+ },
+ "87258": {
+  "key": [
+   "H",
+   "NV",
+   "03"
+  ],
+  "civicapi_ids": [
+   "87258"
+  ],
+  "kalshi_events": [
+   "HOUSENV3-26"
+  ]
+ },
+ "87259": {
+  "key": [
+   "H",
+   "NV",
+   "04"
+  ],
+  "civicapi_ids": [
+   "87259"
+  ],
+  "kalshi_events": [
+   "HOUSENV4-26"
+  ]
+ },
+ "87260": {
+  "key": [
+   "G",
+   "NV",
+   null
+  ],
+  "civicapi_ids": [
+   "87260"
+  ],
+  "kalshi_events": [
+   "GOVPARTYNV-26"
+  ]
+ },
+ "87282": {
+  "key": [
+   "H",
+   "NH",
+   "02"
+  ],
+  "civicapi_ids": [
+   "87282"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-NH02-26"
+  ]
+ },
+ "87283": {
+  "key": [
+   "S",
+   "NH",
+   null
+  ],
+  "civicapi_ids": [
+   "87283"
+  ],
+  "kalshi_events": [
+   "SENATENH-26"
+  ]
+ },
+ "87281": {
+  "key": [
+   "H",
+   "NH",
+   "01"
+  ],
+  "civicapi_ids": [
+   "87281"
+  ],
+  "kalshi_events": [
+   "HOUSENH1-26"
+  ]
+ },
+ "87297": {
+  "key": [
+   "H",
+   "NJ",
+   "08"
+  ],
+  "civicapi_ids": [
+   "87297"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-NJ08-26"
+  ]
+ },
+ "87302": {
+  "key": [
+   "S",
+   "NJ",
+   null
+  ],
+  "civicapi_ids": [
+   "87302"
+  ],
+  "kalshi_events": [
+   "SENATENJ-26"
+  ]
+ },
+ "87296": {
+  "key": [
+   "H",
+   "NJ",
+   "07"
+  ],
+  "civicapi_ids": [
+   "87296"
+  ],
+  "kalshi_events": [
+   "HOUSENJ7-26"
+  ]
+ },
+ "87294": {
+  "key": [
+   "H",
+   "NJ",
+   "05"
+  ],
+  "civicapi_ids": [
+   "87294"
+  ],
+  "kalshi_events": [
+   "HOUSENJ5-26"
+  ]
+ },
+ "87290": {
+  "key": [
+   "H",
+   "NJ",
+   "01"
+  ],
+  "civicapi_ids": [
+   "87290"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-NJ01-26"
+  ]
+ },
+ "87295": {
+  "key": [
+   "H",
+   "NJ",
+   "06"
+  ],
+  "civicapi_ids": [
+   "87295"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-NJ06-26"
+  ]
+ },
+ "87300": {
+  "key": [
+   "H",
+   "NJ",
+   "11"
+  ],
+  "civicapi_ids": [
+   "87300"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-NJ11-26"
+  ]
+ },
+ "87298": {
+  "key": [
+   "H",
+   "NJ",
+   "09"
+  ],
+  "civicapi_ids": [
+   "87298"
+  ],
+  "kalshi_events": [
+   "HOUSENJ9-26"
+  ]
+ },
+ "87299": {
+  "key": [
+   "H",
+   "NJ",
+   "10"
+  ],
+  "civicapi_ids": [
+   "87299"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-NJ10-26"
+  ]
+ },
+ "87293": {
+  "key": [
+   "H",
+   "NJ",
+   "04"
+  ],
+  "civicapi_ids": [
+   "87293"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-NJ04-26"
+  ]
+ },
+ "87291": {
+  "key": [
+   "H",
+   "NJ",
+   "02"
+  ],
+  "civicapi_ids": [
+   "87291"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-NJ02-26"
+  ]
+ },
+ "87292": {
+  "key": [
+   "H",
+   "NJ",
+   "03"
+  ],
+  "civicapi_ids": [
+   "87292"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-NJ03-26"
+  ]
+ },
+ "87301": {
+  "key": [
+   "H",
+   "NJ",
+   "12"
+  ],
+  "civicapi_ids": [
+   "87301"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-NJ12-26"
+  ]
+ },
+ "87287": {
+  "key": [
+   "H",
+   "NM",
+   "03"
+  ],
+  "civicapi_ids": [
+   "87287"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-NM03-26"
+  ]
+ },
+ "87288": {
+  "key": [
+   "S",
+   "NM",
+   null
+  ],
+  "civicapi_ids": [
+   "87288"
+  ],
+  "kalshi_events": [
+   "SENATENM-26"
+  ]
+ },
+ "87285": {
+  "key": [
+   "H",
+   "NM",
+   "01"
+  ],
+  "civicapi_ids": [
+   "87285"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-NM01-26"
+  ]
+ },
+ "87286": {
+  "key": [
+   "H",
+   "NM",
+   "02"
+  ],
+  "civicapi_ids": [
+   "87286"
+  ],
+  "kalshi_events": [
+   "HOUSENM2-26"
+  ]
+ },
+ "87289": {
+  "key": [
+   "G",
+   "NM",
+   null
+  ],
+  "civicapi_ids": [
+   "87289"
+  ],
+  "kalshi_events": [
+   "GOVPARTYNM-26"
+  ]
+ },
+ "87328": {
+  "key": [
+   "H",
+   "NY",
+   "26"
+  ],
+  "civicapi_ids": [
+   "87328"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-NY26-26"
+  ]
+ },
+ "87320": {
+  "key": [
+   "H",
+   "NY",
+   "18"
+  ],
+  "civicapi_ids": [
+   "87320"
+  ],
+  "kalshi_events": [
+   "HOUSENY18-26"
+  ]
+ },
+ "87326": {
+  "key": [
+   "H",
+   "NY",
+   "24"
+  ],
+  "civicapi_ids": [
+   "87326"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-NY24-26"
+  ]
+ },
+ "87325": {
+  "key": [
+   "H",
+   "NY",
+   "23"
+  ],
+  "civicapi_ids": [
+   "87325"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-NY23-26"
+  ]
+ },
+ "87317": {
+  "key": [
+   "H",
+   "NY",
+   "15"
+  ],
+  "civicapi_ids": [
+   "87317"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-NY15-26"
+  ]
+ },
+ "87316": {
+  "key": [
+   "H",
+   "NY",
+   "14"
+  ],
+  "civicapi_ids": [
+   "87316"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-NY14-26"
+  ]
+ },
+ "87322": {
+  "key": [
+   "H",
+   "NY",
+   "20"
+  ],
+  "civicapi_ids": [
+   "87322"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-NY20-26"
+  ]
+ },
+ "87321": {
+  "key": [
+   "H",
+   "NY",
+   "19"
+  ],
+  "civicapi_ids": [
+   "87321"
+  ],
+  "kalshi_events": [
+   "HOUSENY19-26"
+  ]
+ },
+ "87313": {
+  "key": [
+   "H",
+   "NY",
+   "11"
+  ],
+  "civicapi_ids": [
+   "87313"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-NY11-26"
+  ]
+ },
+ "87312": {
+  "key": [
+   "H",
+   "NY",
+   "10"
+  ],
+  "civicapi_ids": [
+   "87312"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-NY10-26"
+  ]
+ },
+ "87319": {
+  "key": [
+   "H",
+   "NY",
+   "17"
+  ],
+  "civicapi_ids": [
+   "87319"
+  ],
+  "kalshi_events": [
+   "HOUSENY17-26"
+  ]
+ },
+ "87318": {
+  "key": [
+   "H",
+   "NY",
+   "16"
+  ],
+  "civicapi_ids": [
+   "87318"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-NY16-26"
+  ]
+ },
+ "87310": {
+  "key": [
+   "H",
+   "NY",
+   "08"
+  ],
+  "civicapi_ids": [
+   "87310"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-NY08-26"
+  ]
+ },
+ "87309": {
+  "key": [
+   "H",
+   "NY",
+   "07"
+  ],
+  "civicapi_ids": [
+   "87309"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-NY07-26"
+  ]
+ },
+ "87315": {
+  "key": [
+   "H",
+   "NY",
+   "13"
+  ],
+  "civicapi_ids": [
+   "87315"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-NY13-26"
+  ]
+ },
+ "87314": {
+  "key": [
+   "H",
+   "NY",
+   "12"
+  ],
+  "civicapi_ids": [
+   "87314"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-NY12-26"
+  ]
+ },
+ "87306": {
+  "key": [
+   "H",
+   "NY",
+   "04"
+  ],
+  "civicapi_ids": [
+   "87306"
+  ],
+  "kalshi_events": [
+   "HOUSENY4-26"
+  ]
+ },
+ "87305": {
+  "key": [
+   "H",
+   "NY",
+   "03"
+  ],
+  "civicapi_ids": [
+   "87305"
+  ],
+  "kalshi_events": [
+   "HOUSENY3-26"
+  ]
+ },
+ "87311": {
+  "key": [
+   "H",
+   "NY",
+   "09"
+  ],
+  "civicapi_ids": [
+   "87311"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-NY09-26"
+  ]
+ },
+ "87303": {
+  "key": [
+   "H",
+   "NY",
+   "01"
+  ],
+  "civicapi_ids": [
+   "87303"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-NY01-26"
+  ]
+ },
+ "87327": {
+  "key": [
+   "H",
+   "NY",
+   "25"
+  ],
+  "civicapi_ids": [
+   "87327"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-NY25-26"
+  ]
+ },
+ "87308": {
+  "key": [
+   "H",
+   "NY",
+   "06"
+  ],
+  "civicapi_ids": [
+   "87308"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-NY06-26"
+  ]
+ },
+ "87307": {
+  "key": [
+   "H",
+   "NY",
+   "05"
+  ],
+  "civicapi_ids": [
+   "87307"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-NY05-26"
+  ]
+ },
+ "87324": {
+  "key": [
+   "H",
+   "NY",
+   "22"
+  ],
+  "civicapi_ids": [
+   "87324"
+  ],
+  "kalshi_events": [
+   "HOUSENY22-26"
+  ]
+ },
+ "87323": {
+  "key": [
+   "H",
+   "NY",
+   "21"
+  ],
+  "civicapi_ids": [
+   "87323"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-NY21-26"
+  ]
+ },
+ "87304": {
+  "key": [
+   "H",
+   "NY",
+   "02"
+  ],
+  "civicapi_ids": [
+   "87304"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-NY02-26"
+  ]
+ },
+ "87329": {
+  "key": [
+   "G",
+   "NY",
+   null
+  ],
+  "civicapi_ids": [
+   "87329"
+  ],
+  "kalshi_events": [
+   "GOVPARTYNY-26"
+  ]
+ },
+ "87336": {
+  "key": [
+   "H",
+   "NC",
+   "05"
+  ],
+  "civicapi_ids": [
+   "87336"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-NC05-26"
+  ]
+ },
+ "87341": {
+  "key": [
+   "H",
+   "NC",
+   "10"
+  ],
+  "civicapi_ids": [
+   "87341"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-NC10-26"
+  ]
+ },
+ "87333": {
+  "key": [
+   "H",
+   "NC",
+   "02"
+  ],
+  "civicapi_ids": [
+   "87333"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-NC02-26"
+  ]
+ },
+ "87340": {
+  "key": [
+   "H",
+   "NC",
+   "09"
+  ],
+  "civicapi_ids": [
+   "87340"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-NC09-26"
+  ]
+ },
+ "87344": {
+  "key": [
+   "H",
+   "NC",
+   "13"
+  ],
+  "civicapi_ids": [
+   "87344"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-NC13-26"
+  ]
+ },
+ "87337": {
+  "key": [
+   "H",
+   "NC",
+   "06"
+  ],
+  "civicapi_ids": [
+   "87337"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-NC06-26"
+  ]
+ },
+ "87334": {
+  "key": [
+   "H",
+   "NC",
+   "03"
+  ],
+  "civicapi_ids": [
+   "87334"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-NC03-26"
+  ]
+ },
+ "87343": {
+  "key": [
+   "H",
+   "NC",
+   "12"
+  ],
+  "civicapi_ids": [
+   "87343"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-NC12-26"
+  ]
+ },
+ "87335": {
+  "key": [
+   "H",
+   "NC",
+   "04"
+  ],
+  "civicapi_ids": [
+   "87335"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-NC04-26"
+  ]
+ },
+ "87339": {
+  "key": [
+   "H",
+   "NC",
+   "08"
+  ],
+  "civicapi_ids": [
+   "87339"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-NC08-26"
+  ]
+ },
+ "87342": {
+  "key": [
+   "H",
+   "NC",
+   "11"
+  ],
+  "civicapi_ids": [
+   "87342"
+  ],
+  "kalshi_events": [
+   "KXHOUSENC11-26"
+  ]
+ },
+ "87338": {
+  "key": [
+   "H",
+   "NC",
+   "07"
+  ],
+  "civicapi_ids": [
+   "87338"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-NC07-26"
+  ]
+ },
+ "87332": {
+  "key": [
+   "H",
+   "NC",
+   "01"
+  ],
+  "civicapi_ids": [
+   "87332"
+  ],
+  "kalshi_events": [
+   "HOUSENC1-26"
+  ]
+ },
+ "87345": {
+  "key": [
+   "H",
+   "NC",
+   "14"
+  ],
+  "civicapi_ids": [
+   "87345"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-NC14-26"
+  ]
+ },
+ "87346": {
+  "key": [
+   "S",
+   "NC",
+   null
+  ],
+  "civicapi_ids": [
+   "87346"
+  ],
+  "kalshi_events": [
+   "SENATENC-26"
+  ]
+ },
+ "87347": {
+  "key": [
+   "H",
+   "ND",
+   "AL"
+  ],
+  "civicapi_ids": [
+   "87347"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-NDAL-26"
+  ]
+ },
+ "87362": {
+  "key": [
+   "H",
+   "OH",
+   "13"
+  ],
+  "civicapi_ids": [
+   "87362"
+  ],
+  "kalshi_events": [
+   "HOUSEOH13-26"
+  ]
+ },
+ "87357": {
+  "key": [
+   "H",
+   "OH",
+   "08"
+  ],
+  "civicapi_ids": [
+   "87357"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-OH08-26"
+  ]
+ },
+ "87363": {
+  "key": [
+   "H",
+   "OH",
+   "14"
+  ],
+  "civicapi_ids": [
+   "87363"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-OH14-26"
+  ]
+ },
+ "87527": {
+  "key": [
+   "S",
+   "OH",
+   "special"
+  ],
+  "civicapi_ids": [
+   "87527"
+  ],
+  "kalshi_events": [
+   "SENATEOHS-26"
+  ]
+ },
+ "87364": {
+  "key": [
+   "H",
+   "OH",
+   "15"
+  ],
+  "civicapi_ids": [
+   "87364"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-OH15-26"
+  ]
+ },
+ "87355": {
+  "key": [
+   "H",
+   "OH",
+   "06"
+  ],
+  "civicapi_ids": [
+   "87355"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-OH06-26"
+  ]
+ },
+ "87350": {
+  "key": [
+   "H",
+   "OH",
+   "01"
+  ],
+  "civicapi_ids": [
+   "87350"
+  ],
+  "kalshi_events": [
+   "HOUSEOH1-26"
+  ]
+ },
+ "87356": {
+  "key": [
+   "H",
+   "OH",
+   "07"
+  ],
+  "civicapi_ids": [
+   "87356"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-OH07-26"
+  ]
+ },
+ "87358": {
+  "key": [
+   "H",
+   "OH",
+   "09"
+  ],
+  "civicapi_ids": [
+   "87358"
+  ],
+  "kalshi_events": [
+   "HOUSEOH9-26"
+  ]
+ },
+ "87359": {
+  "key": [
+   "H",
+   "OH",
+   "10"
+  ],
+  "civicapi_ids": [
+   "87359"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-OH10-26"
+  ]
+ },
+ "87361": {
+  "key": [
+   "H",
+   "OH",
+   "12"
+  ],
+  "civicapi_ids": [
+   "87361"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-OH12-26"
+  ]
+ },
+ "87360": {
+  "key": [
+   "H",
+   "OH",
+   "11"
+  ],
+  "civicapi_ids": [
+   "87360"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-OH11-26"
+  ]
+ },
+ "87351": {
+  "key": [
+   "H",
+   "OH",
+   "02"
+  ],
+  "civicapi_ids": [
+   "87351"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-OH02-26"
+  ]
+ },
+ "87352": {
+  "key": [
+   "H",
+   "OH",
+   "03"
+  ],
+  "civicapi_ids": [
+   "87352"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-OH03-26"
+  ]
+ },
+ "87354": {
+  "key": [
+   "H",
+   "OH",
+   "05"
+  ],
+  "civicapi_ids": [
+   "87354"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-OH05-26"
+  ]
+ },
+ "87353": {
+  "key": [
+   "H",
+   "OH",
+   "04"
+  ],
+  "civicapi_ids": [
+   "87353"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-OH04-26"
+  ]
+ },
+ "87365": {
+  "key": [
+   "G",
+   "OH",
+   null
+  ],
+  "civicapi_ids": [
+   "87365"
+  ],
+  "kalshi_events": [
+   "GOVPARTYOH-26"
+  ]
+ },
+ "87510": {
+  "key": [
+   "H",
+   "OK",
+   "02"
+  ],
+  "civicapi_ids": [
+   "87510"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-OK02-26"
+  ]
+ },
+ "87512": {
+  "key": [
+   "H",
+   "OK",
+   "04"
+  ],
+  "civicapi_ids": [
+   "87512"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-OK04-26"
+  ]
+ },
+ "87509": {
+  "key": [
+   "H",
+   "OK",
+   "01"
+  ],
+  "civicapi_ids": [
+   "87509"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-OK01-26"
+  ]
+ },
+ "87526": {
+  "key": [
+   "S",
+   "OK",
+   null
+  ],
+  "civicapi_ids": [
+   "87526"
+  ],
+  "kalshi_events": [
+   "SENATEOK-26"
+  ]
+ },
+ "87513": {
+  "key": [
+   "H",
+   "OK",
+   "05"
+  ],
+  "civicapi_ids": [
+   "87513"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-OK05-26"
+  ]
+ },
+ "87511": {
+  "key": [
+   "H",
+   "OK",
+   "03"
+  ],
+  "civicapi_ids": [
+   "87511"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-OK03-26"
+  ]
+ },
+ "87582": {
+  "key": [
+   "G",
+   "OK",
+   null
+  ],
+  "civicapi_ids": [
+   "87582"
+  ],
+  "kalshi_events": [
+   "GOVPARTYOK-26"
+  ]
+ },
+ "87368": {
+  "key": [
+   "H",
+   "OR",
+   "01"
+  ],
+  "civicapi_ids": [
+   "87368"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-OR01-26"
+  ]
+ },
+ "87370": {
+  "key": [
+   "H",
+   "OR",
+   "03"
+  ],
+  "civicapi_ids": [
+   "87370"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-OR03-26"
+  ]
+ },
+ "87372": {
+  "key": [
+   "H",
+   "OR",
+   "05"
+  ],
+  "civicapi_ids": [
+   "87372"
+  ],
+  "kalshi_events": [
+   "HOUSEOR5-26"
+  ]
+ },
+ "87374": {
+  "key": [
+   "S",
+   "OR",
+   null
+  ],
+  "civicapi_ids": [
+   "87374"
+  ],
+  "kalshi_events": [
+   "SENATEOR-26"
+  ]
+ },
+ "87369": {
+  "key": [
+   "H",
+   "OR",
+   "02"
+  ],
+  "civicapi_ids": [
+   "87369"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-OR02-26"
+  ]
+ },
+ "87371": {
+  "key": [
+   "H",
+   "OR",
+   "04"
+  ],
+  "civicapi_ids": [
+   "87371"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-OR04-26"
+  ]
+ },
+ "87373": {
+  "key": [
+   "H",
+   "OR",
+   "06"
+  ],
+  "civicapi_ids": [
+   "87373"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-OR06-26"
+  ]
+ },
+ "87375": {
+  "key": [
+   "G",
+   "OR",
+   null
+  ],
+  "civicapi_ids": [
+   "87375"
+  ],
+  "kalshi_events": [
+   "GOVPARTYOR-26"
+  ]
+ },
+ "87382": {
+  "key": [
+   "H",
+   "PA",
+   "07"
+  ],
+  "civicapi_ids": [
+   "87382"
+  ],
+  "kalshi_events": [
+   "HOUSEPA7-26"
+  ]
+ },
+ "87377": {
+  "key": [
+   "H",
+   "PA",
+   "02"
+  ],
+  "civicapi_ids": [
+   "87377"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-PA02-26"
+  ]
+ },
+ "87383": {
+  "key": [
+   "H",
+   "PA",
+   "08"
+  ],
+  "civicapi_ids": [
+   "87383"
+  ],
+  "kalshi_events": [
+   "HOUSEPA8-26"
+  ]
+ },
+ "87385": {
+  "key": [
+   "H",
+   "PA",
+   "10"
+  ],
+  "civicapi_ids": [
+   "87385"
+  ],
+  "kalshi_events": [
+   "HOUSEPA10-26"
+  ]
+ },
+ "87380": {
+  "key": [
+   "H",
+   "PA",
+   "05"
+  ],
+  "civicapi_ids": [
+   "87380"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-PA05-26"
+  ]
+ },
+ "87386": {
+  "key": [
+   "H",
+   "PA",
+   "11"
+  ],
+  "civicapi_ids": [
+   "87386"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-PA11-26"
+  ]
+ },
+ "87388": {
+  "key": [
+   "H",
+   "PA",
+   "13"
+  ],
+  "civicapi_ids": [
+   "87388"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-PA13-26"
+  ]
+ },
+ "87376": {
+  "key": [
+   "H",
+   "PA",
+   "01"
+  ],
+  "civicapi_ids": [
+   "87376"
+  ],
+  "kalshi_events": [
+   "HOUSEPA1-26"
+  ]
+ },
+ "87378": {
+  "key": [
+   "H",
+   "PA",
+   "03"
+  ],
+  "civicapi_ids": [
+   "87378"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-PA03-26"
+  ]
+ },
+ "87391": {
+  "key": [
+   "H",
+   "PA",
+   "16"
+  ],
+  "civicapi_ids": [
+   "87391"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-PA16-26"
+  ]
+ },
+ "87379": {
+  "key": [
+   "H",
+   "PA",
+   "04"
+  ],
+  "civicapi_ids": [
+   "87379"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-PA04-26"
+  ]
+ },
+ "87381": {
+  "key": [
+   "H",
+   "PA",
+   "06"
+  ],
+  "civicapi_ids": [
+   "87381"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-PA06-26"
+  ]
+ },
+ "87389": {
+  "key": [
+   "H",
+   "PA",
+   "14"
+  ],
+  "civicapi_ids": [
+   "87389"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-PA14-26"
+  ]
+ },
+ "87384": {
+  "key": [
+   "H",
+   "PA",
+   "09"
+  ],
+  "civicapi_ids": [
+   "87384"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-PA09-26"
+  ]
+ },
+ "87390": {
+  "key": [
+   "H",
+   "PA",
+   "15"
+  ],
+  "civicapi_ids": [
+   "87390"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-PA15-26"
+  ]
+ },
+ "87392": {
+  "key": [
+   "H",
+   "PA",
+   "17"
+  ],
+  "civicapi_ids": [
+   "87392"
+  ],
+  "kalshi_events": [
+   "HOUSEPA17-26"
+  ]
+ },
+ "87387": {
+  "key": [
+   "H",
+   "PA",
+   "12"
+  ],
+  "civicapi_ids": [
+   "87387"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-PA12-26"
+  ]
+ },
+ "87393": {
+  "key": [
+   "G",
+   "PA",
+   null
+  ],
+  "civicapi_ids": [
+   "87393"
+  ],
+  "kalshi_events": [
+   "GOVPARTYPA-26"
+  ]
+ },
+ "87396": {
+  "key": [
+   "S",
+   "RI",
+   null
+  ],
+  "civicapi_ids": [
+   "87396"
+  ],
+  "kalshi_events": [
+   "SENATERI-26"
+  ]
+ },
+ "87394": {
+  "key": [
+   "H",
+   "RI",
+   "01"
+  ],
+  "civicapi_ids": [
+   "87394"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-RI01-26"
+  ]
+ },
+ "87395": {
+  "key": [
+   "H",
+   "RI",
+   "02"
+  ],
+  "civicapi_ids": [
+   "87395"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-RI02-26"
+  ]
+ },
+ "87397": {
+  "key": [
+   "G",
+   "RI",
+   null
+  ],
+  "civicapi_ids": [
+   "87397"
+  ],
+  "kalshi_events": [
+   "GOVPARTYRI-26"
+  ]
+ },
+ "87409": {
+  "key": [
+   "S",
+   "SC",
+   null
+  ],
+  "civicapi_ids": [
+   "87409"
+  ],
+  "kalshi_events": [
+   "SENATESC-26"
+  ]
+ },
+ "87404": {
+  "key": [
+   "H",
+   "SC",
+   "03"
+  ],
+  "civicapi_ids": [
+   "87404"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-SC03-26"
+  ]
+ },
+ "87402": {
+  "key": [
+   "H",
+   "SC",
+   "01"
+  ],
+  "civicapi_ids": [
+   "87402"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-SC01-26"
+  ]
+ },
+ "87408": {
+  "key": [
+   "H",
+   "SC",
+   "07"
+  ],
+  "civicapi_ids": [
+   "87408"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-SC07-26"
+  ]
+ },
+ "87406": {
+  "key": [
+   "H",
+   "SC",
+   "05"
+  ],
+  "civicapi_ids": [
+   "87406"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-SC05-26"
+  ]
+ },
+ "87403": {
+  "key": [
+   "H",
+   "SC",
+   "02"
+  ],
+  "civicapi_ids": [
+   "87403"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-SC02-26"
+  ]
+ },
+ "87405": {
+  "key": [
+   "H",
+   "SC",
+   "04"
+  ],
+  "civicapi_ids": [
+   "87405"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-SC04-26"
+  ]
+ },
+ "87407": {
+  "key": [
+   "H",
+   "SC",
+   "06"
+  ],
+  "civicapi_ids": [
+   "87407"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-SC06-26"
+  ]
+ },
+ "87410": {
+  "key": [
+   "G",
+   "SC",
+   null
+  ],
+  "civicapi_ids": [
+   "87410"
+  ],
+  "kalshi_events": [
+   "GOVPARTYSC-26"
+  ]
+ },
+ "87445": {
+  "key": [
+   "H",
+   "SD",
+   "AL"
+  ],
+  "civicapi_ids": [
+   "87445"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-SDAL-26"
+  ]
+ },
+ "87446": {
+  "key": [
+   "S",
+   "SD",
+   null
+  ],
+  "civicapi_ids": [
+   "87446"
+  ],
+  "kalshi_events": [
+   "SENATESD-26"
+  ]
+ },
+ "87447": {
+  "key": [
+   "G",
+   "SD",
+   null
+  ],
+  "civicapi_ids": [
+   "87447"
+  ],
+  "kalshi_events": [
+   "GOVPARTYSD-26"
+  ]
+ },
+ "87450": {
+  "key": [
+   "H",
+   "TN",
+   "03"
+  ],
+  "civicapi_ids": [
+   "87450"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-TN03-26"
+  ]
+ },
+ "87455": {
+  "key": [
+   "H",
+   "TN",
+   "08"
+  ],
+  "civicapi_ids": [
+   "87455"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-TN08-26"
+  ]
+ },
+ "87449": {
+  "key": [
+   "H",
+   "TN",
+   "02"
+  ],
+  "civicapi_ids": [
+   "87449"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-TN02-26"
+  ]
+ },
+ "87454": {
+  "key": [
+   "H",
+   "TN",
+   "07"
+  ],
+  "civicapi_ids": [
+   "87454"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-TN07-26"
+  ]
+ },
+ "87448": {
+  "key": [
+   "H",
+   "TN",
+   "01"
+  ],
+  "civicapi_ids": [
+   "87448"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-TN01-26"
+  ]
+ },
+ "87453": {
+  "key": [
+   "H",
+   "TN",
+   "06"
+  ],
+  "civicapi_ids": [
+   "87453"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-TN06-26"
+  ]
+ },
+ "87451": {
+  "key": [
+   "H",
+   "TN",
+   "04"
+  ],
+  "civicapi_ids": [
+   "87451"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-TN04-26"
+  ]
+ },
+ "87452": {
+  "key": [
+   "H",
+   "TN",
+   "05"
+  ],
+  "civicapi_ids": [
+   "87452"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-TN05-26"
+  ]
+ },
+ "87475": {
+  "key": [
+   "S",
+   "TN",
+   null
+  ],
+  "civicapi_ids": [
+   "87475"
+  ],
+  "kalshi_events": [
+   "SENATETN-26"
+  ]
+ },
+ "87456": {
+  "key": [
+   "H",
+   "TN",
+   "09"
+  ],
+  "civicapi_ids": [
+   "87456"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-TN09-26"
+  ]
+ },
+ "87476": {
+  "key": [
+   "G",
+   "TN",
+   null
+  ],
+  "civicapi_ids": [
+   "87476"
+  ],
+  "kalshi_events": [
+   "GOVPARTYTN-26"
+  ]
+ },
+ "87436": {
+  "key": [
+   "H",
+   "TX",
+   "37"
+  ],
+  "civicapi_ids": [
+   "87436"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-TX37-26"
+  ]
+ },
+ "56011": {
+  "key": [
+   "H",
+   "TX",
+   "28"
+  ],
+  "civicapi_ids": [
+   "56011"
+  ],
+  "kalshi_events": [
+   "HOUSETX28-26"
+  ]
+ },
+ "87417": {
+  "key": [
+   "H",
+   "TX",
+   "09"
+  ],
+  "civicapi_ids": [
+   "87417"
+  ],
+  "kalshi_events": [
+   "KXHOUSETX9-26"
+  ]
+ },
+ "87427": {
+  "key": [
+   "H",
+   "TX",
+   "20"
+  ],
+  "civicapi_ids": [
+   "87427"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-TX20-26"
+  ]
+ },
+ "87437": {
+  "key": [
+   "H",
+   "TX",
+   "38"
+  ],
+  "civicapi_ids": [
+   "87437"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-TX38-26"
+  ]
+ },
+ "56012": {
+  "key": [
+   "H",
+   "TX",
+   "31"
+  ],
+  "civicapi_ids": [
+   "56012"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-TX31-26"
+  ]
+ },
+ "87418": {
+  "key": [
+   "H",
+   "TX",
+   "11"
+  ],
+  "civicapi_ids": [
+   "87418"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-TX11-26"
+  ]
+ },
+ "87428": {
+  "key": [
+   "H",
+   "TX",
+   "23"
+  ],
+  "civicapi_ids": [
+   "87428"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-TX23-26"
+  ]
+ },
+ "87438": {
+  "key": [
+   "S",
+   "TX",
+   null
+  ],
+  "civicapi_ids": [
+   "87438"
+  ],
+  "kalshi_events": [
+   "SENATETX-26"
+  ]
+ },
+ "56013": {
+  "key": [
+   "H",
+   "TX",
+   "34"
+  ],
+  "civicapi_ids": [
+   "56013"
+  ],
+  "kalshi_events": [
+   "HOUSETX34-26"
+  ]
+ },
+ "87419": {
+  "key": [
+   "H",
+   "TX",
+   "12"
+  ],
+  "civicapi_ids": [
+   "87419"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-TX12-26"
+  ]
+ },
+ "87429": {
+  "key": [
+   "H",
+   "TX",
+   "24"
+  ],
+  "civicapi_ids": [
+   "87429"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-TX24-26"
+  ]
+ },
+ "56004": {
+  "key": [
+   "H",
+   "TX",
+   "04"
+  ],
+  "civicapi_ids": [
+   "56004"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-TX04-26"
+  ]
+ },
+ "56014": {
+  "key": [
+   "H",
+   "TX",
+   "36"
+  ],
+  "civicapi_ids": [
+   "56014"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-TX36-26"
+  ]
+ },
+ "87420": {
+  "key": [
+   "H",
+   "TX",
+   "13"
+  ],
+  "civicapi_ids": [
+   "87420"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-TX13-26"
+  ]
+ },
+ "87430": {
+  "key": [
+   "H",
+   "TX",
+   "25"
+  ],
+  "civicapi_ids": [
+   "87430"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-TX25-26"
+  ]
+ },
+ "56005": {
+  "key": [
+   "H",
+   "TX",
+   "08"
+  ],
+  "civicapi_ids": [
+   "56005"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-TX08-26"
+  ]
+ },
+ "87411": {
+  "key": [
+   "H",
+   "TX",
+   "01"
+  ],
+  "civicapi_ids": [
+   "87411"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-TX01-26"
+  ]
+ },
+ "87421": {
+  "key": [
+   "H",
+   "TX",
+   "14"
+  ],
+  "civicapi_ids": [
+   "87421"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-TX14-26"
+  ]
+ },
+ "87431": {
+  "key": [
+   "H",
+   "TX",
+   "29"
+  ],
+  "civicapi_ids": [
+   "87431"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-TX29-26"
+  ]
+ },
+ "56006": {
+  "key": [
+   "H",
+   "TX",
+   "10"
+  ],
+  "civicapi_ids": [
+   "56006"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-TX10-26"
+  ]
+ },
+ "87412": {
+  "key": [
+   "H",
+   "TX",
+   "02"
+  ],
+  "civicapi_ids": [
+   "87412"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-TX02-26"
+  ]
+ },
+ "87422": {
+  "key": [
+   "H",
+   "TX",
+   "15"
+  ],
+  "civicapi_ids": [
+   "87422"
+  ],
+  "kalshi_events": [
+   "HOUSETX15-26"
+  ]
+ },
+ "87432": {
+  "key": [
+   "H",
+   "TX",
+   "30"
+  ],
+  "civicapi_ids": [
+   "87432"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-TX30-26"
+  ]
+ },
+ "56007": {
+  "key": [
+   "H",
+   "TX",
+   "21"
+  ],
+  "civicapi_ids": [
+   "56007"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-TX21-26"
+  ]
+ },
+ "87413": {
+  "key": [
+   "H",
+   "TX",
+   "03"
+  ],
+  "civicapi_ids": [
+   "87413"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-TX03-26"
+  ]
+ },
+ "87423": {
+  "key": [
+   "H",
+   "TX",
+   "16"
+  ],
+  "civicapi_ids": [
+   "87423"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-TX16-26"
+  ]
+ },
+ "87433": {
+  "key": [
+   "H",
+   "TX",
+   "32"
+  ],
+  "civicapi_ids": [
+   "87433"
+  ],
+  "kalshi_events": [
+   "KXHOUSETX32-26"
+  ]
+ },
+ "56008": {
+  "key": [
+   "H",
+   "TX",
+   "22"
+  ],
+  "civicapi_ids": [
+   "56008"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-TX22-26"
+  ]
+ },
+ "87414": {
+  "key": [
+   "H",
+   "TX",
+   "05"
+  ],
+  "civicapi_ids": [
+   "87414"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-TX05-26"
+  ]
+ },
+ "87424": {
+  "key": [
+   "H",
+   "TX",
+   "17"
+  ],
+  "civicapi_ids": [
+   "87424"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-TX17-26"
+  ]
+ },
+ "87434": {
+  "key": [
+   "H",
+   "TX",
+   "33"
+  ],
+  "civicapi_ids": [
+   "87434"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-TX33-26"
+  ]
+ },
+ "56009": {
+  "key": [
+   "H",
+   "TX",
+   "26"
+  ],
+  "civicapi_ids": [
+   "56009"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-TX26-26"
+  ]
+ },
+ "87415": {
+  "key": [
+   "H",
+   "TX",
+   "06"
+  ],
+  "civicapi_ids": [
+   "87415"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-TX06-26"
+  ]
+ },
+ "87425": {
+  "key": [
+   "H",
+   "TX",
+   "18"
+  ],
+  "civicapi_ids": [
+   "87425"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-TX18-26"
+  ]
+ },
+ "87435": {
+  "key": [
+   "H",
+   "TX",
+   "35"
+  ],
+  "civicapi_ids": [
+   "87435"
+  ],
+  "kalshi_events": [
+   "KXHOUSETX35-26"
+  ]
+ },
+ "56010": {
+  "key": [
+   "H",
+   "TX",
+   "27"
+  ],
+  "civicapi_ids": [
+   "56010"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-TX27-26"
+  ]
+ },
+ "87416": {
+  "key": [
+   "H",
+   "TX",
+   "07"
+  ],
+  "civicapi_ids": [
+   "87416"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-TX07-26"
+  ]
+ },
+ "87426": {
+  "key": [
+   "H",
+   "TX",
+   "19"
+  ],
+  "civicapi_ids": [
+   "87426"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-TX19-26"
+  ]
+ },
+ "55857": {
+  "key": [
+   "G",
+   "TX",
+   null
+  ],
+  "civicapi_ids": [
+   "55857"
+  ],
+  "kalshi_events": [
+   "GOVPARTYTX-26"
+  ]
+ },
+ "87458": {
+  "key": [
+   "H",
+   "UT",
+   "02"
+  ],
+  "civicapi_ids": [
+   "87458"
+  ],
+  "kalshi_events": [
+   "KXHOUSEUT02-26"
+  ]
+ },
+ "87459": {
+  "key": [
+   "H",
+   "UT",
+   "03"
+  ],
+  "civicapi_ids": [
+   "87459"
+  ],
+  "kalshi_events": [
+   "KXHOUSEUT03-26"
+  ]
+ },
+ "87460": {
+  "key": [
+   "H",
+   "UT",
+   "04"
+  ],
+  "civicapi_ids": [
+   "87460"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-UT04-26"
+  ]
+ },
+ "87457": {
+  "key": [
+   "H",
+   "UT",
+   "01"
+  ],
+  "civicapi_ids": [
+   "87457"
+  ],
+  "kalshi_events": [
+   "KXHOUSEUT01-26"
+  ]
+ },
+ "87502": {
+  "key": [
+   "H",
+   "VT",
+   "AL"
+  ],
+  "civicapi_ids": [
+   "87502"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-VTAL-26"
+  ]
+ },
+ "87503": {
+  "key": [
+   "G",
+   "VT",
+   null
+  ],
+  "civicapi_ids": [
+   "87503"
+  ],
+  "kalshi_events": [
+   "GOVPARTYVT-26"
+  ]
+ },
+ "87466": {
+  "key": [
+   "H",
+   "VA",
+   "06"
+  ],
+  "civicapi_ids": [
+   "87466"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-VA06-26"
+  ]
+ },
+ "87468": {
+  "key": [
+   "H",
+   "VA",
+   "08"
+  ],
+  "civicapi_ids": [
+   "87468"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-VA08-26"
+  ]
+ },
+ "87471": {
+  "key": [
+   "H",
+   "VA",
+   "11"
+  ],
+  "civicapi_ids": [
+   "87471"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-VA11-26"
+  ]
+ },
+ "87469": {
+  "key": [
+   "H",
+   "VA",
+   "09"
+  ],
+  "civicapi_ids": [
+   "87469"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-VA09-26"
+  ]
+ },
+ "87470": {
+  "key": [
+   "H",
+   "VA",
+   "10"
+  ],
+  "civicapi_ids": [
+   "87470"
+  ],
+  "kalshi_events": [
+   "KXHOUSEVA10-26"
+  ]
+ },
+ "87461": {
+  "key": [
+   "H",
+   "VA",
+   "01"
+  ],
+  "civicapi_ids": [
+   "87461"
+  ],
+  "kalshi_events": [
+   "HOUSEVA1-26"
+  ]
+ },
+ "87464": {
+  "key": [
+   "H",
+   "VA",
+   "04"
+  ],
+  "civicapi_ids": [
+   "87464"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-VA04-26"
+  ]
+ },
+ "87462": {
+  "key": [
+   "H",
+   "VA",
+   "02"
+  ],
+  "civicapi_ids": [
+   "87462"
+  ],
+  "kalshi_events": [
+   "HOUSEVA2-26"
+  ]
+ },
+ "87463": {
+  "key": [
+   "H",
+   "VA",
+   "03"
+  ],
+  "civicapi_ids": [
+   "87463"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-VA03-26"
+  ]
+ },
+ "87472": {
+  "key": [
+   "S",
+   "VA",
+   null
+  ],
+  "civicapi_ids": [
+   "87472"
+  ],
+  "kalshi_events": [
+   "SENATEVA-26"
+  ]
+ },
+ "87467": {
+  "key": [
+   "H",
+   "VA",
+   "07"
+  ],
+  "civicapi_ids": [
+   "87467"
+  ],
+  "kalshi_events": [
+   "HOUSEVA7-26"
+  ]
+ },
+ "87465": {
+  "key": [
+   "H",
+   "VA",
+   "05"
+  ],
+  "civicapi_ids": [
+   "87465"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-VA05-26"
+  ]
+ },
+ "87519": {
+  "key": [
+   "H",
+   "WA",
+   "06"
+  ],
+  "civicapi_ids": [
+   "87519"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-WA06-26"
+  ]
+ },
+ "87520": {
+  "key": [
+   "H",
+   "WA",
+   "07"
+  ],
+  "civicapi_ids": [
+   "87520"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-WA07-26"
+  ]
+ },
+ "87518": {
+  "key": [
+   "H",
+   "WA",
+   "05"
+  ],
+  "civicapi_ids": [
+   "87518"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-WA05-26"
+  ]
+ },
+ "87517": {
+  "key": [
+   "H",
+   "WA",
+   "04"
+  ],
+  "civicapi_ids": [
+   "87517"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-WA04-26"
+  ]
+ },
+ "87522": {
+  "key": [
+   "H",
+   "WA",
+   "09"
+  ],
+  "civicapi_ids": [
+   "87522"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-WA09-26"
+  ]
+ },
+ "87523": {
+  "key": [
+   "H",
+   "WA",
+   "10"
+  ],
+  "civicapi_ids": [
+   "87523"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-WA10-26"
+  ]
+ },
+ "87521": {
+  "key": [
+   "H",
+   "WA",
+   "08"
+  ],
+  "civicapi_ids": [
+   "87521"
+  ],
+  "kalshi_events": [
+   "KXHOUSEWA8-26"
+  ]
+ },
+ "87515": {
+  "key": [
+   "H",
+   "WA",
+   "02"
+  ],
+  "civicapi_ids": [
+   "87515"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-WA02-26"
+  ]
+ },
+ "87516": {
+  "key": [
+   "H",
+   "WA",
+   "03"
+  ],
+  "civicapi_ids": [
+   "87516"
+  ],
+  "kalshi_events": [
+   "HOUSEWA3-26"
+  ]
+ },
+ "87514": {
+  "key": [
+   "H",
+   "WA",
+   "01"
+  ],
+  "civicapi_ids": [
+   "87514"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-WA01-26"
+  ]
+ },
+ "87477": {
+  "key": [
+   "S",
+   "WV",
+   null
+  ],
+  "civicapi_ids": [
+   "87477"
+  ],
+  "kalshi_events": [
+   "SENATEWV-26"
+  ]
+ },
+ "87473": {
+  "key": [
+   "H",
+   "WV",
+   "01"
+  ],
+  "civicapi_ids": [
+   "87473"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-WV01-26"
+  ]
+ },
+ "87474": {
+  "key": [
+   "H",
+   "WV",
+   "02"
+  ],
+  "civicapi_ids": [
+   "87474"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-WV02-26"
+  ]
+ },
+ "87484": {
+  "key": [
+   "H",
+   "WI",
+   "02"
+  ],
+  "civicapi_ids": [
+   "87484"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-WI02-26"
+  ]
+ },
+ "87490": {
+  "key": [
+   "H",
+   "WI",
+   "08"
+  ],
+  "civicapi_ids": [
+   "87490"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-WI08-26"
+  ]
+ },
+ "87488": {
+  "key": [
+   "H",
+   "WI",
+   "06"
+  ],
+  "civicapi_ids": [
+   "87488"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-WI06-26"
+  ]
+ },
+ "87483": {
+  "key": [
+   "H",
+   "WI",
+   "01"
+  ],
+  "civicapi_ids": [
+   "87483"
+  ],
+  "kalshi_events": [
+   "HOUSEWI1-26"
+  ]
+ },
+ "87485": {
+  "key": [
+   "H",
+   "WI",
+   "03"
+  ],
+  "civicapi_ids": [
+   "87485"
+  ],
+  "kalshi_events": [
+   "HOUSEWI3-26"
+  ]
+ },
+ "87487": {
+  "key": [
+   "H",
+   "WI",
+   "05"
+  ],
+  "civicapi_ids": [
+   "87487"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-WI05-26"
+  ]
+ },
+ "87489": {
+  "key": [
+   "H",
+   "WI",
+   "07"
+  ],
+  "civicapi_ids": [
+   "87489"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-WI07-26"
+  ]
+ },
+ "87486": {
+  "key": [
+   "H",
+   "WI",
+   "04"
+  ],
+  "civicapi_ids": [
+   "87486"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-WI04-26"
+  ]
+ },
+ "87491": {
+  "key": [
+   "G",
+   "WI",
+   null
+  ],
+  "civicapi_ids": [
+   "87491"
+  ],
+  "kalshi_events": [
+   "GOVPARTYWI-26"
+  ]
+ },
+ "87495": {
+  "key": [
+   "H",
+   "WY",
+   "AL"
+  ],
+  "civicapi_ids": [
+   "87495"
+  ],
+  "kalshi_events": [
+   "KXHOUSERACE-WYAL-26"
+  ]
+ },
+ "87496": {
+  "key": [
+   "S",
+   "WY",
+   null
+  ],
+  "civicapi_ids": [
+   "87496"
+  ],
+  "kalshi_events": [
+   "SENATEWY-26"
+  ]
+ },
+ "87497": {
+  "key": [
+   "G",
+   "WY",
+   null
+  ],
+  "civicapi_ids": [
+   "87497"
+  ],
+  "kalshi_events": [
+   "GOVPARTYWY-26"
+  ]
+ }
+}

@@ -1,0 +1,409 @@
+race_id,state,office,district,ok,why,match_rate,vote_cov,split_suspect,mode,max_unmatched_vote_share_any_snapshot
+55857,TX,G,,False,no 2024 file for this race,,,,,
+56004,TX,H,04,False,match 1.00 votecov 0.74 split False,1.0,0.7394982720019021,False,county,0.0
+56005,TX,H,08,False,match 0.75 votecov 0.89 split False,0.75,0.8936719884738016,False,county,0.10630374432933848
+56006,TX,H,10,False,match 0.54 votecov 0.70 split False,0.5384615384615384,0.7028129654014456,False,county,0.21756348522124327
+56007,TX,H,21,True,,1.0,0.9664628784094667,False,county,0.0
+56008,TX,H,22,False,match 1.00 votecov 0.91 split False,1.0,0.9141349227787194,False,county,0.0
+56009,TX,H,26,True,,1.0,0.9999922765410232,False,county,0.0
+56010,TX,H,27,False,match 0.53 votecov 0.86 split True,0.5294117647058824,0.8646796565389696,True,county,0.8802148240460507
+56011,TX,H,28,False,match 0.58 votecov 0.45 split False,0.5833333333333334,0.44790767948755716,False,county,0.4976690715210327
+56012,TX,H,31,False,match 0.71 votecov 0.97 split False,0.7142857142857143,0.9737032318306207,False,county,0.04494922180157442
+56013,TX,H,34,False,match 0.80 votecov 0.65 split False,0.8,0.6475100183149269,False,county,1.0
+56014,TX,H,36,False,match 0.78 votecov 0.90 split False,0.7777777777777778,0.8970331764404851,False,county,1.0
+81000,MS,H,01,True,,1.0,1.0,False,county,0.0
+81001,MS,H,02,True,,1.0,1.0,False,county,0.0
+81002,MS,H,03,False,no 2024 file for this race,,,,,
+81003,MS,H,04,True,,1.0,1.0,False,county,0.0
+81004,MS,S,,True,,1.0,1.0,False,county,0.0
+86901,AL,H,02,False,match 0.50 votecov 0.55 split False,0.5,0.5514155913699884,False,county,1.0
+86902,AL,H,03,False,no 2024 file for this race,,,,,
+86903,AL,H,04,False,no 2024 file for this race,,,,,
+86904,AL,H,05,False,no 2024 file for this race,,,,,
+86905,AL,H,06,True,,1.0,1.0,False,county,0.0
+86906,AL,H,07,False,match 0.80 votecov 0.98 split False,0.8,0.9811319466957872,False,county,0.7726056714820759
+86907,AL,S,,False,no 2024 file for this race,,,,,
+86908,AL,G,,False,no 2024 file for this race,,,,,
+86916,AK,S,,False,no 2024 file for this race,,,,,
+86917,AZ,H,01,True,,1.0,1.0,False,county,0.0
+86918,AZ,H,02,True,,1.0,1.0,False,county,0.0
+86919,AZ,H,03,True,,1.0,1.0,False,county,0.0
+86920,AZ,H,04,True,,1.0,1.0,False,county,0.0
+86921,AZ,H,05,True,,1.0,1.0,False,county,0.0
+86922,AZ,H,06,True,,1.0,1.0,False,county,0.0
+86923,AZ,H,07,True,,1.0,1.0,False,county,0.0
+86924,AZ,H,08,True,,1.0,1.0,False,county,0.0
+86925,AZ,H,09,True,,1.0,1.0,False,county,0.0
+86928,AZ,G,,False,no 2024 file for this race,,,,,
+86938,AR,G,,False,no 2024 file for this race,,,,,
+86946,AR,H,02,True,,1.0,1.0,False,county,0.0
+86947,AR,H,03,True,,1.0,1.0,False,county,0.0
+86948,AR,H,04,True,,1.0,1.0,False,county,0.0
+86949,AR,S,,False,no 2024 file for this race,,,,,
+86952,CA,G,,False,no 2024 file for this race,,,,,
+86958,CA,H,10,True,,1.0,1.0,False,county,0.0
+86961,CA,H,13,False,match 1.00 votecov 1.00 split True,1.0,1.0,True,county,0.0
+86964,CA,H,16,False,no 2024 file for this race,,,,,
+86965,CA,H,17,True,,1.0,1.0,False,county,0.0
+86967,CA,H,19,True,,1.0,1.0,False,county,0.0
+86968,CA,H,01,False,match 0.44 votecov 0.44 split False,0.4444444444444444,0.4393348954352375,False,county,0.8577917895521882
+86969,CA,H,20,False,no 2024 file for this race,,,,,
+86970,CA,H,21,True,,1.0,1.0,False,county,0.0
+86971,CA,H,22,False,match 0.60 votecov 1.00 split False,0.6,1.0,False,county,0.5971203177580405
+86972,CA,H,23,False,match 0.75 votecov 1.00 split False,0.75,1.0,False,county,0.053142092925407225
+86973,CA,H,24,True,,1.0,1.0,False,county,0.0
+86975,CA,H,26,True,,1.0,1.0,False,county,0.0
+86976,CA,H,27,True,,1.0,1.0,False,county,0.0
+86977,CA,H,28,True,,1.0,1.0,False,county,0.0
+86980,CA,H,30,True,,1.0,1.0,False,county,0.0
+86981,CA,H,31,False,match 0.50 votecov 1.00 split False,0.5,1.0,False,county,1.0
+86983,CA,H,33,False,match 0.50 votecov 1.00 split False,0.5,1.0,False,county,0.01586646529924136
+86985,CA,H,35,True,,1.0,1.0,False,county,0.0
+86989,CA,H,39,True,,1.0,1.0,False,county,0.0
+86990,CA,H,03,False,match 1.00 votecov 0.92 split True,1.0,0.9205636577609498,True,county,0.0
+86995,CA,H,44,True,,1.0,1.0,False,county,0.0
+86996,CA,H,45,True,,1.0,1.0,False,county,0.0
+86997,CA,H,46,True,,1.0,1.0,False,county,0.0
+86998,CA,H,47,True,,1.0,1.0,False,county,0.0
+86999,CA,H,48,True,,1.0,1.0,False,county,0.0
+87000,CA,H,49,False,match 1.00 votecov 1.00 split True,1.0,1.0,True,county,0.0
+87002,CA,H,50,True,,1.0,1.0,False,county,0.0
+87004,CA,H,52,True,,1.0,1.0,False,county,0.0
+87005,CA,H,05,False,match 0.67 votecov 1.00 split True,0.6666666666666666,1.0,True,county,0.08180243167326184
+87006,CA,H,06,False,match 0.33 votecov 1.00 split False,0.3333333333333333,1.0,False,county,1.0
+87008,CA,H,08,False,match 0.40 votecov 1.00 split True,0.4,1.0,True,county,0.10245121370775821
+87009,CA,H,09,True,,1.0,0.9964512625468954,False,county,0.0
+87012,CO,H,03,True,,1.0,1.0,False,county,0.0
+87013,CO,H,04,True,,1.0,1.0,False,county,0.0
+87014,CO,H,05,True,,1.0,1.0,False,county,0.0
+87017,CO,H,08,True,,1.0,1.0,False,county,0.0
+87023,CT,H,01,False,match 0.87 votecov 1.00 split False,0.8709677419354839,1.0,False,town,0.5
+87024,CT,H,04,False,match 0.85 votecov 1.00 split False,0.85,1.0,False,town,0.5
+87025,CT,H,05,False,match 0.89 votecov 1.00 split False,0.8913043478260869,1.0,False,town,0.5
+87026,CT,G,,False,no 2024 file for this race,,,,,
+87027,CT,H,02,False,match 0.93 votecov 1.00 split False,0.927536231884058,1.0,False,town,0.5
+87040,FL,H,01,True,,1.0,1.0,False,county,0.0
+87041,FL,H,02,True,,1.0,1.0,False,county,0.0
+87042,FL,H,03,True,,1.0,1.0,False,county,0.0
+87043,FL,H,04,True,,1.0,1.0,False,county,0.0
+87044,FL,H,05,True,,1.0,1.0,False,county,0.0
+87045,FL,H,06,True,,1.0,1.0,False,county,0.0
+87046,FL,H,07,True,,1.0,1.0,False,county,0.0
+87047,FL,H,08,False,match 1.00 votecov 0.79 split False,1.0,0.7871874222995773,False,county,0.0
+87048,FL,H,09,False,match 0.43 votecov 1.00 split False,0.42857142857142855,1.0,False,county,0.9731986793552146
+87050,FL,H,11,True,,1.0,0.9558321356582803,False,county,0.0
+87051,FL,H,12,False,match 0.50 votecov 0.53 split False,0.5,0.5290935387867494,False,county,0.4843216370562844
+87052,FL,H,13,False,match 0.50 votecov 1.00 split False,0.5,1.0,False,county,1.0
+87053,FL,H,14,False,match 1.00 votecov 0.72 split False,1.0,0.7234975798506503,False,county,0.0
+87054,FL,H,15,False,match 0.50 votecov 0.85 split True,0.5,0.8470239721595076,True,county,1.0
+87055,FL,H,16,False,match 0.17 votecov 0.54 split False,0.16666666666666666,0.5397064937124676,False,county,1.0
+87056,FL,H,17,True,,1.0,1.0,False,county,0.0
+87057,FL,H,18,False,match 0.50 votecov 0.70 split False,0.5,0.6962068635497539,False,county,0.13381697748689036
+87060,FL,H,21,True,,1.0,1.0,False,county,0.0
+87061,FL,H,22,False,match 0.25 votecov 1.00 split False,0.25,1.0,False,county,1.0
+87062,FL,H,23,False,match 1.00 votecov 0.29 split False,1.0,0.28987462498363686,False,county,0.0
+87064,FL,H,25,False,match 0.33 votecov 1.00 split False,0.3333333333333333,1.0,False,county,1.0
+87065,FL,H,26,False,match 0.50 votecov 0.64 split False,0.5,0.6354764244737504,False,county,0.5223252810649995
+87066,FL,H,27,True,,1.0,1.0,False,county,0.0
+87067,FL,H,28,True,,1.0,1.0,False,county,0.0
+87069,FL,G,,False,no 2024 file for this race,,,,,
+87073,GA,H,01,True,,1.0,1.0,False,county,0.0
+87074,GA,H,02,True,,1.0,1.0,False,county,0.0
+87075,GA,H,03,True,,1.0,1.0,False,county,0.0
+87076,GA,H,04,True,,1.0,1.0,False,county,0.0
+87077,GA,H,05,True,,1.0,1.0,False,county,0.0
+87078,GA,H,06,True,,1.0,1.0,False,county,0.0
+87079,GA,H,07,True,,1.0,1.0,False,county,0.0
+87080,GA,H,08,True,,1.0,1.0,False,county,0.0
+87081,GA,H,09,True,,1.0,1.0,False,county,0.0
+87082,GA,H,10,True,,1.0,1.0,False,county,0.0
+87083,GA,H,11,True,,1.0,1.0,False,county,0.0
+87084,GA,H,12,True,,1.0,1.0,False,county,0.0
+87085,GA,H,13,True,,1.0,1.0,False,county,0.0
+87086,GA,H,14,True,,1.0,1.0,False,county,0.0
+87087,GA,S,,False,no 2024 file for this race,,,,,
+87088,GA,G,,False,no 2024 file for this race,,,,,
+87098,HI,H,01,True,,1.0,1.0,False,county,0.0
+87099,HI,H,02,False,match 0.80 votecov 1.00 split False,0.8,1.0,False,county,0.0
+87100,HI,G,,False,no 2024 file for this race,,,,,
+87103,ID,S,,False,no 2024 file for this race,,,,,
+87104,ID,H,01,True,,1.0,1.0,False,county,0.0
+87105,ID,H,02,True,,1.0,1.0,False,county,0.0
+87106,ID,G,,False,no 2024 file for this race,,,,,
+87117,IL,H,06,False,match 0.67 votecov 1.00 split False,0.6666666666666666,1.0,False,county,0.0
+87121,IL,H,10,False,match 0.75 votecov 1.00 split False,0.75,1.0,False,county,0.0
+87124,IL,H,13,True,,1.0,1.0,False,county,0.0
+87125,IL,H,14,True,,1.0,1.0,False,county,0.0
+87126,IL,H,15,False,no 2024 file for this race,,,,,
+87127,IL,H,16,False,no 2024 file for this race,,,,,
+87128,IL,H,17,True,,1.0,1.0,False,county,0.0
+87135,IN,H,01,True,,1.0,1.0,False,county,0.0
+87136,IN,H,02,True,,1.0,1.0,False,county,0.0
+87137,IN,H,03,True,,1.0,1.0,False,county,0.0
+87138,IN,H,04,True,,1.0,1.0,False,county,0.0
+87139,IN,H,05,True,,1.0,1.0,False,county,0.0
+87140,IN,H,06,True,,1.0,1.0,False,county,0.0
+87141,IN,H,07,True,,1.0,1.0,False,county,0.0
+87142,IN,H,08,True,,1.0,1.0,False,county,0.0
+87143,IN,H,09,True,,1.0,1.0,False,county,0.0
+87147,IA,H,01,True,,1.0,1.0,False,county,0.0
+87148,IA,H,02,True,,1.0,1.0,False,county,0.0
+87149,IA,H,03,True,,1.0,1.0,False,county,0.0
+87150,IA,H,04,True,,1.0,1.0,False,county,0.0
+87151,IA,S,,False,no 2024 file for this race,,,,,
+87152,IA,G,,False,no 2024 file for this race,,,,,
+87159,KS,H,02,True,,1.0,1.0,False,county,0.0
+87160,KS,H,03,True,,1.0,1.0,False,county,0.0
+87161,KS,H,04,True,,1.0,1.0,False,county,0.0
+87162,KS,S,,False,no 2024 file for this race,,,,,
+87168,KY,H,01,True,,1.0,1.0,False,county,0.0
+87169,KY,H,02,True,,1.0,1.0,False,county,0.0
+87171,KY,H,04,False,no 2024 file for this race,,,,,
+87172,KY,H,05,False,no 2024 file for this race,,,,,
+87173,KY,H,06,True,,1.0,1.0,False,county,0.0
+87174,KY,S,,False,no 2024 file for this race,,,,,
+87177,LA,H,01,False,no 2024 file for this race,,,,,
+87178,LA,H,02,False,no 2024 file for this race,,,,,
+87179,LA,H,03,False,no 2024 file for this race,,,,,
+87181,LA,H,05,False,no 2024 file for this race,,,,,
+87186,ME,H,01,True,,0.9741379310344828,0.9956070840758559,False,town,0.01631920951736581
+87187,ME,H,02,True,,0.9578947368421052,0.9838495801761212,False,town,0.019983163274444597
+87188,ME,S,,True,,0.959758551307847,0.9900288890621042,False,town,0.016053142459135434
+87189,ME,G,,False,no 2024 file for this race,,,,,
+87190,MD,H,01,True,,1.0,1.0,False,county,0.0
+87191,MD,H,02,True,,1.0,1.0,False,county,0.0
+87192,MD,H,03,True,,1.0,1.0,False,county,0.0
+87193,MD,H,04,True,,1.0,1.0,False,county,0.0
+87194,MD,H,05,True,,1.0,1.0,False,county,0.0
+87195,MD,H,06,True,,1.0,1.0,False,county,0.0
+87201,MI,H,01,True,,1.0,1.0,False,county,0.0
+87202,MI,H,02,True,,1.0,1.0,False,county,0.0
+87203,MI,H,03,True,,1.0,1.0,False,county,0.0
+87204,MI,H,04,True,,1.0,1.0,False,county,0.0
+87205,MI,H,05,True,,1.0,1.0,False,county,0.0
+87206,MI,H,06,True,,1.0,1.0,False,county,0.0
+87207,MI,H,07,True,,1.0,1.0,False,county,0.0
+87208,MI,H,08,True,,1.0,1.0,False,county,0.0
+87209,MI,H,09,True,,1.0,1.0,False,county,0.0
+87210,MI,H,10,True,,1.0,1.0,False,county,0.0
+87211,MI,H,11,True,,1.0,1.0,False,county,0.0
+87212,MI,H,12,True,,1.0,1.0,False,county,0.0
+87214,MI,S,,True,,1.0,1.0,False,county,0.0
+87215,MI,G,,False,no 2024 file for this race,,,,,
+87221,MN,H,01,True,,1.0,1.0,False,county,0.0
+87222,MN,H,02,True,,1.0,1.0,False,county,0.0
+87223,MN,H,03,True,,1.0,1.0,False,county,0.0
+87224,MN,H,04,True,,1.0,1.0,False,county,0.0
+87225,MN,H,05,True,,1.0,1.0,False,county,0.0
+87226,MN,H,06,True,,1.0,1.0,False,county,0.0
+87228,MN,H,08,True,,1.0,1.0,False,county,0.0
+87229,MN,S,,True,,1.0,1.0,False,county,0.0
+87230,MN,G,,False,no 2024 file for this race,,,,,
+87235,MO,H,02,True,,1.0,1.0,False,county,0.0
+87236,MO,H,03,True,,1.0,1.0,False,county,0.0
+87237,MO,H,04,True,,1.0,1.0,False,county,0.0
+87238,MO,H,05,True,,1.0,1.0,False,county,0.0
+87239,MO,H,06,True,,1.0,1.0,False,county,0.0
+87240,MO,H,07,True,,1.0,1.0,False,county,0.0
+87241,MO,H,08,True,,1.0,1.0,False,county,0.0
+87245,MT,H,01,True,,1.0,1.0,False,county,0.0
+87246,MT,H,02,True,,1.0,1.0,False,county,0.0
+87247,MT,S,,True,,1.0,1.0,False,county,0.0
+87251,NE,H,01,True,,1.0,1.0,False,county,0.0
+87252,NE,H,02,True,,1.0,1.0,False,county,0.0
+87253,NE,H,03,True,,1.0,1.0,False,county,0.0
+87254,NE,S,,False,no 2024 file for this race,,,,,
+87256,NV,H,01,True,,1.0,1.0,False,county,0.0
+87257,NV,H,02,False,no 2024 file for this race,,,,,
+87258,NV,H,03,True,,1.0,1.0,False,county,0.0
+87260,NV,G,,False,no 2024 file for this race,,,,,
+87266,MA,H,01,False,no 2024 file for this race,,,,,
+87268,MA,H,03,False,no 2024 file for this race,,,,,
+87269,MA,H,04,False,no 2024 file for this race,,,,,
+87271,MA,H,06,False,no 2024 file for this race,,,,,
+87273,MA,H,08,True,,1.0,1.0,False,town,0.0
+87275,MA,S,,True,,0.9971509971509972,0.9989533737700087,False,town,0.0028536552673933306
+87281,NH,H,01,False,match 0.62 votecov 0.73 split False,0.6181818181818182,0.7253932506495465,False,town,0.6052684024806274
+87282,NH,H,02,False,match 0.74 votecov 0.75 split False,0.7393364928909952,0.7548585433507489,False,town,0.42559188275084553
+87283,NH,S,,False,no 2024 file for this race,,,,,
+87285,NM,H,01,True,,1.0,1.0,False,county,0.0
+87286,NM,H,02,True,,1.0,1.0,False,county,0.0
+87287,NM,H,03,True,,1.0,1.0,False,county,0.0
+87289,NM,G,,False,no 2024 file for this race,,,,,
+87290,NJ,H,01,True,,1.0,1.0,False,county,0.0
+87291,NJ,H,02,True,,1.0,1.0,False,county,0.0
+87292,NJ,H,03,True,,1.0,1.0,False,county,0.0
+87293,NJ,H,04,True,,1.0,1.0,False,county,0.0
+87294,NJ,H,05,True,,1.0,1.0,False,county,0.0
+87295,NJ,H,06,True,,1.0,1.0,False,county,0.0
+87296,NJ,H,07,True,,1.0,1.0,False,county,0.0
+87297,NJ,H,08,True,,1.0,1.0,False,county,0.0
+87298,NJ,H,09,True,,1.0,1.0,False,county,0.0
+87301,NJ,H,12,True,,1.0,1.0,False,county,0.0
+87302,NJ,S,,True,,1.0,1.0,False,county,0.0
+87303,NY,H,01,False,no 2024 units,,,,,
+87304,NY,H,02,False,no 2024 units,,,,,
+87305,NY,H,03,False,no 2024 units,,,,,
+87306,NY,H,04,False,no 2024 units,,,,,
+87307,NY,H,05,False,no 2024 units,,,,,
+87308,NY,H,06,False,no 2024 units,,,,,
+87309,NY,H,07,False,no 2024 units,,,,,
+87310,NY,H,08,False,no 2024 units,,,,,
+87311,NY,H,09,False,no 2024 units,,,,,
+87313,NY,H,11,False,no 2024 units,,,,,
+87314,NY,H,12,False,no 2024 units,,,,,
+87315,NY,H,13,False,no 2024 units,,,,,
+87316,NY,H,14,False,no 2024 units,,,,,
+87317,NY,H,15,False,no 2024 units,,,,,
+87318,NY,H,16,False,no 2024 units,,,,,
+87319,NY,H,17,False,no 2024 units,,,,,
+87320,NY,H,18,False,no 2024 units,,,,,
+87321,NY,H,19,False,no 2024 units,,,,,
+87322,NY,H,20,False,no 2024 units,,,,,
+87323,NY,H,21,False,no 2024 units,,,,,
+87324,NY,H,22,False,no 2024 units,,,,,
+87326,NY,H,24,False,no 2024 units,,,,,
+87327,NY,H,25,False,no 2024 units,,,,,
+87328,NY,H,26,False,no 2024 units,,,,,
+87329,NY,G,,False,no 2024 file for this race,,,,,
+87332,NC,H,01,False,match 0.72 votecov 0.66 split False,0.72,0.657194332543234,False,county,0.5012249424305347
+87333,NC,H,02,True,,1.0,1.0,False,county,0.0
+87334,NC,H,03,False,no 2024 file for this race,,,,,
+87335,NC,H,04,True,,1.0,1.0,False,county,0.0
+87336,NC,H,05,True,,1.0,1.0,False,county,0.0
+87337,NC,H,06,False,no 2024 file for this race,,,,,
+87338,NC,H,07,True,,1.0,1.0,False,county,0.0
+87339,NC,H,08,True,,1.0,1.0,False,county,0.0
+87340,NC,H,09,True,,1.0,1.0,False,county,0.0
+87341,NC,H,10,True,,1.0,1.0,False,county,0.0
+87343,NC,H,12,True,,1.0,1.0,False,county,0.0
+87344,NC,H,13,True,,1.0,1.0,False,county,0.0
+87345,NC,H,14,True,,1.0,1.0,False,county,0.0
+87346,NC,S,,False,no 2024 file for this race,,,,,
+87350,OH,H,01,False,match 0.67 votecov 1.00 split False,0.6666666666666666,1.0,False,county,0.06830925478791759
+87351,OH,H,02,False,match 0.75 votecov 0.81 split False,0.75,0.8130313867892445,False,county,1.0
+87352,OH,H,03,True,,1.0,1.0,False,county,0.0
+87353,OH,H,04,False,match 0.79 votecov 0.93 split True,0.7857142857142857,0.933843016818553,True,county,0.5829852557923673
+87354,OH,H,05,False,match 0.78 votecov 0.79 split False,0.7777777777777778,0.7879743408942658,False,county,0.2256305895484802
+87355,OH,H,06,False,match 0.80 votecov 0.89 split False,0.8,0.8869874448591788,False,county,0.04970058537241797
+87356,OH,H,07,False,match 0.75 votecov 0.99 split False,0.75,0.9934136088777659,False,county,0.11232785576475285
+87357,OH,H,08,True,,1.0,1.0,False,county,0.0
+87358,OH,H,09,False,match 0.70 votecov 0.92 split False,0.7,0.9218246511813857,False,county,0.39133210746756564
+87359,OH,H,10,False,match 0.67 votecov 0.91 split False,0.6666666666666666,0.9114542031471682,False,county,1.0
+87360,OH,H,11,True,,1.0,1.0,False,county,0.0
+87361,OH,H,12,False,match 0.82 votecov 0.89 split False,0.8181818181818182,0.8853488274222227,False,county,0.22647841684990164
+87362,OH,H,13,True,,1.0,1.0,False,county,0.0
+87363,OH,H,14,False,match 0.83 votecov 1.00 split False,0.8333333333333334,1.0,False,county,1.0
+87364,OH,H,15,False,match 0.71 votecov 0.96 split True,0.7142857142857143,0.9573140397240538,True,county,0.16115931087000385
+87365,OH,G,,False,no 2024 file for this race,,,,,
+87368,OR,H,01,True,,1.0,1.0,False,county,0.0
+87369,OR,H,02,False,match 0.91 votecov 1.00 split False,0.9090909090909091,1.0,False,county,0.0
+87371,OR,H,04,True,,1.0,1.0,False,county,0.0
+87372,OR,H,05,True,,1.0,1.0,False,county,0.0
+87373,OR,H,06,True,,1.0,1.0,False,county,0.0
+87374,OR,S,,False,no 2024 file for this race,,,,,
+87375,OR,G,,False,no 2024 file for this race,,,,,
+87376,PA,H,01,True,,1.0,1.0,False,county,0.0
+87381,PA,H,06,True,,1.0,1.0,False,county,0.0
+87382,PA,H,07,True,,1.0,1.0,False,county,0.0
+87383,PA,H,08,False,match 0.83 votecov 1.00 split False,0.8333333333333334,1.0,False,county,0.4920231753252369
+87384,PA,H,09,False,match 0.92 votecov 1.00 split False,0.9230769230769231,1.0,False,county,0.4971528627281668
+87385,PA,H,10,True,,1.0,1.0,False,county,0.0
+87386,PA,H,11,False,match 0.67 votecov 1.00 split False,0.6666666666666666,1.0,False,county,0.4556070287539936
+87388,PA,H,13,True,,1.0,1.0,False,county,0.0
+87389,PA,H,14,True,,1.0,1.0,False,county,0.0
+87390,PA,H,15,False,match 0.95 votecov 1.00 split False,0.9473684210526315,1.0,False,county,0.4904949454269937
+87391,PA,H,16,True,,1.0,1.0,False,county,0.0
+87392,PA,H,17,True,,1.0,1.0,False,county,0.0
+87394,RI,H,01,True,,0.95,1.0,False,town,0.003103326182492242
+87395,RI,H,02,True,,0.9545454545454546,1.0,False,town,0.0017991284741287663
+87396,RI,S,,True,,0.975,1.0,False,town,0.0023821935769236845
+87397,RI,G,,False,no 2024 file for this race,,,,,
+87402,SC,H,01,True,,1.0,1.0,False,county,0.0
+87403,SC,H,02,True,,1.0,1.0,False,county,0.0
+87404,SC,H,03,True,,1.0,1.0,False,county,0.0
+87405,SC,H,04,True,,1.0,1.0,False,county,0.0
+87406,SC,H,05,True,,1.0,1.0,False,county,0.0
+87407,SC,H,06,True,,1.0,1.0,False,county,0.0
+87408,SC,H,07,True,,1.0,1.0,False,county,0.0
+87409,SC,S,,False,no 2024 file for this race,,,,,
+87410,SC,G,,False,no 2024 file for this race,,,,,
+87412,TX,H,02,True,,1.0,1.0,False,county,0.0
+87413,TX,H,03,False,match 0.29 votecov 1.00 split False,0.2857142857142857,1.0,False,county,0.11789665266920302
+87414,TX,H,05,False,match 0.80 votecov 0.90 split False,0.8,0.896811238525227,False,county,0.07030357623766054
+87416,TX,H,07,True,,1.0,1.0,False,county,0.0
+87417,TX,H,09,False,no 2024 file for this race,,,,,
+87418,TX,H,11,False,no 2024 file for this race,,,,,
+87419,TX,H,12,True,,1.0,1.0,False,county,0.0
+87420,TX,H,13,False,no 2024 file for this race,,,,,
+87421,TX,H,14,False,match 0.67 votecov 1.00 split False,0.6666666666666666,1.0,False,county,0.298231473140202
+87422,TX,H,15,False,match 0.27 votecov 0.70 split False,0.2727272727272727,0.6966738020011709,False,county,1.0
+87423,TX,H,16,True,,1.0,1.0,False,county,0.0
+87424,TX,H,17,False,match 0.64 votecov 0.56 split True,0.6363636363636364,0.5638567629414312,True,county,0.15277630945249088
+87425,TX,H,18,False,match 0.50 votecov 1.00 split False,0.5,1.0,False,county,1.0
+87426,TX,H,19,False,no 2024 file for this race,,,,,
+87427,TX,H,20,False,no 2024 file for this race,,,,,
+87428,TX,H,23,True,,1.0,0.9828951405239009,False,county,0.0
+87429,TX,H,24,True,,1.0,1.0,False,county,0.0
+87430,TX,H,25,False,no 2024 file for this race,,,,,
+87432,TX,H,30,False,no 2024 file for this race,,,,,
+87433,TX,H,32,False,match 0.25 votecov 0.96 split False,0.25,0.9581956776102967,False,county,0.4202879280542494
+87434,TX,H,33,False,match 1.00 votecov 0.52 split False,1.0,0.516036424259568,False,county,0.0
+87435,TX,H,35,False,match 0.25 votecov 0.35 split False,0.25,0.3475519419719579,False,county,0.37803197681324685
+87436,TX,H,37,False,match 1.00 votecov 0.94 split False,1.0,0.9364220186177782,False,county,0.0
+87437,TX,H,38,True,,1.0,1.0,False,county,0.0
+87438,TX,S,,True,,1.0,1.0,False,county,0.0
+87446,SD,S,,False,no 2024 file for this race,,,,,
+87447,SD,G,,False,no 2024 file for this race,,,,,
+87448,TN,H,01,True,,1.0,1.0,False,county,0.0
+87449,TN,H,02,True,,1.0,1.0,False,county,0.0
+87450,TN,H,03,False,match 0.78 votecov 0.95 split False,0.7777777777777778,0.9501153204996461,False,county,0.10107290233837689
+87451,TN,H,04,False,match 0.73 votecov 0.73 split False,0.7272727272727273,0.725836778343522,False,county,0.6670724180496502
+87452,TN,H,05,False,match 0.18 votecov 0.42 split False,0.17647058823529413,0.4185254800201822,False,county,1.0
+87454,TN,H,07,False,match 0.62 votecov 0.70 split False,0.625,0.7037247099077656,False,county,0.32191792480127995
+87455,TN,H,08,False,match 0.83 votecov 0.71 split False,0.8333333333333334,0.7141477212885364,False,county,1.0
+87456,TN,H,09,False,match 0.07 votecov 0.95 split False,0.06666666666666667,0.948360102457276,False,county,1.0
+87457,UT,H,01,False,match 1.00 votecov 0.12 split False,1.0,0.11981032809959141,False,county,0.0
+87458,UT,H,02,False,match 0.20 votecov 0.17 split False,0.2,0.17215788015984715,False,county,0.5928001060694841
+87459,UT,H,03,False,match 0.53 votecov 0.65 split True,0.5263157894736842,0.6515374675587775,True,county,0.42717362073602116
+87460,UT,H,04,False,match 0.57 votecov 1.00 split False,0.5714285714285714,1.0,False,county,0.1669360886592784
+87461,VA,H,01,True,,1.0,1.0,False,county,0.0
+87462,VA,H,02,True,,1.0,1.0,False,county,0.0
+87463,VA,H,03,True,,1.0,1.0,False,county,0.0
+87464,VA,H,04,True,,1.0,1.0,False,county,0.0
+87465,VA,H,05,True,,1.0,1.0,False,county,0.0
+87466,VA,H,06,True,,1.0,1.0,False,county,0.0
+87467,VA,H,07,True,,1.0,1.0,False,county,0.0
+87468,VA,H,08,True,,1.0,1.0,False,county,0.0
+87469,VA,H,09,True,,1.0,1.0,False,county,0.0
+87470,VA,H,10,True,,1.0,1.0,False,county,0.0
+87471,VA,H,11,True,,1.0,1.0,False,county,0.0
+87472,VA,S,,True,,1.0,1.0,False,county,0.0
+87473,WV,H,01,True,,1.0,1.0,False,county,0.0
+87474,WV,H,02,True,,1.0,1.0,False,county,0.0
+87475,TN,S,,True,,1.0,1.0,False,county,0.0
+87476,TN,G,,False,no 2024 file for this race,,,,,
+87477,WV,S,,True,,1.0,1.0,False,county,0.0
+87483,WI,H,01,True,,1.0,1.0,False,county,0.0
+87484,WI,H,02,True,,1.0,1.0,False,county,0.0
+87485,WI,H,03,True,,1.0,1.0,False,county,0.0
+87486,WI,H,04,True,,1.0,1.0,False,county,0.0
+87487,WI,H,05,True,,1.0,1.0,False,county,0.0
+87489,WI,H,07,True,,1.0,1.0,False,county,0.0
+87490,WI,H,08,True,,1.0,1.0,False,county,0.0
+87491,WI,G,,False,no 2024 file for this race,,,,,
+87496,WY,S,,True,,1.0,1.0,False,county,0.0
+87497,WY,G,,False,no 2024 file for this race,,,,,
+87503,VT,G,,True,,0.9838056680161943,0.9704967189485202,False,town,0.0947054436987323
+87509,OK,H,01,True,,1.0,1.0,False,county,0.0
+87511,OK,H,03,False,no 2024 file for this race,,,,,
+87513,OK,H,05,True,,1.0,1.0,False,county,0.0
+87515,WA,H,02,True,,1.0,1.0,False,county,0.0
+87516,WA,H,03,True,,1.0,1.0,False,county,0.0
+87517,WA,H,04,False,no 2024 file for this race,,,,,
+87518,WA,H,05,True,,1.0,1.0,False,county,0.0
+87519,WA,H,06,True,,1.0,1.0,False,county,0.0
+87520,WA,H,07,True,,1.0,1.0,False,county,0.0
+87522,WA,H,09,False,no 2024 file for this race,,,,,
+87526,OK,S,,False,no 2024 file for this race,,,,,
+87582,OK,G,,False,no 2024 file for this race,,,,,

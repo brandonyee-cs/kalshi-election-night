@@ -1,0 +1,19 @@
+{
+ "count_weight_at_s": {
+  "0.10": 0.22,
+  "0.25": 0.31,
+  "0.45": 0.524,
+  "0.50": 0.579,
+  "0.56": 0.646,
+  "0.60": 0.687,
+  "0.75": 0.828,
+  "0.90": 0.971
+ },
+ "half_vote_read_median_s": 0.548,
+ "count_weight_at_median_half_vote_read": 0.637,
+ "count_weight_median_over_half_vote_reads": 0.637,
+ "tau_at_median_half_read": 0.0686,
+ "sigma0": 0.0908,
+ "snapshot_median_s": 0.608,
+ "count_weight_median_over_scored_snapshots": 0.695
+}

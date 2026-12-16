@@ -1,0 +1,10 @@
+definition,reads,leader_lost,mean_leader_prob,leader_won_share
+primary: first snapshot with eevp >= 0.5,333,58,,
+"primary: first snapshot with eevp >= 0.5 | benchmark prob for the count leader in [0.5, 0.7)",24,18,0.599968763551809,0.25
+"primary: first snapshot with eevp >= 0.5 | benchmark prob for the count leader in [0.7, 0.9)",39,16,0.8341094967454503,0.5897435897435898
+last snapshot with eevp < 0.5,341,60,,
+"last snapshot with eevp < 0.5 | benchmark prob for the count leader in [0.5, 0.7)",18,10,0.610137173148619,0.4444444444444444
+"last snapshot with eevp < 0.5 | benchmark prob for the count leader in [0.7, 0.9)",38,7,0.8238313248584441,0.8157894736842105
+snapshot nearest 0.5 within 0.1,264,49,,
+"snapshot nearest 0.5 within 0.1 | benchmark prob for the count leader in [0.5, 0.7)",19,16,0.5966351449960345,0.1578947368421053
+"snapshot nearest 0.5 within 0.1 | benchmark prob for the count leader in [0.7, 0.9)",30,11,0.8408016114126119,0.6333333333333333
